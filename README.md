@@ -1,4 +1,4 @@
-# ResQBelt — Phase 2 prototype (ResQTeam)
+# ResQBelt — Smart seat belt for driver medical emergencies (ResQTeam)
 
 A smart seat belt that detects a medical emergency at the wheel (cardiac event, seizure), checks on the driver,
 and brings the car to a safe stop with hazard lights, a signed V2X warning and an encrypted emergency call.
