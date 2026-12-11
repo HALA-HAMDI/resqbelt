@@ -1,0 +1,88 @@
+================ s2_base (--relay 0 --rsu-fail 0) ================
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** rsu1 wired rsu1-eth1 <-> psap psap-eth0: 100 Mbit/s, priority off, ping OK
+*** rsu2 wired rsu2-eth1 <-> psap psap-eth1: 100 Mbit/s, priority off, ping OK
+*** static ARP: car1 knows 6 neighbours (expected 6)
+*** Stopping 0 controllers
+*** Stopping 16 links
+*** Stopping switches/access points
+*** Stopping nodes
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+        other vehicles on the shoulder after the stop: 0 (must be 0)
+HAZARD  82 sent; t0 -> first transmission 17.4 ms (sender side)
+  car2:  423 m at t0 | t0->first rx 10003.7 ms | network 1.28 ms (max 3.06) | PDR 22 % | warned before 100 m: yes
+  car3:  173 m at t0 | t0->first rx   18.4 ms | network 1.02 ms (max 3.50) | PDR 100 % | warned before 100 m: yes
+  car4:  273 m at t0 | t0->first rx   18.5 ms | network 1.46 ms (max 4.63) | PDR 100 % | warned before 100 m: yes
+ECALL   sent 3.4 ms after t0 | ACK 21.1 ms after t0 | round trip 17.7 ms | 1 attempt(s)
+  car2: first message heard at 315 m from the ego
+  car3: first message heard at 173 m from the ego
+  car4: first message heard at 273 m from the ego
+POOLED  2 receivers within 300 m at t0 | PDR 100.0 % | network delay ms: p50 1.12  p95 2.10  p99 3.20  max 4.63
+  car2: accepted 18 (0 only via a relay) | duplicates dropped 0 | rejected 0
+  car3: accepted 82 (0 only via a relay) | duplicates dropped 0 | rejected 0
+  car4: accepted 82 (0 only via a relay) | duplicates dropped 0 | rejected 0
+        eCall tx      attempt 1 at t0+    3.4 ms via rsu:10.0.0.101
+        eCall ack     attempt 1 at t0+   21.1 ms via 10.0.0.101
+================ s2_relay (--relay 1 --rsu-fail 0) ================
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** rsu1 wired rsu1-eth1 <-> psap psap-eth0: 100 Mbit/s, priority off, ping OK
+*** rsu2 wired rsu2-eth1 <-> psap psap-eth1: 100 Mbit/s, priority off, ping OK
+*** static ARP: car1 knows 6 neighbours (expected 6)
+*** Stopping 0 controllers
+*** Stopping 16 links
+*** Stopping switches/access points
+*** Stopping nodes
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+        other vehicles on the shoulder after the stop: 0 (must be 0)
+HAZARD  82 sent; t0 -> first transmission 8.8 ms (sender side)
+  car2:  423 m at t0 | t0->first rx   21.5 ms | network 10.66 ms (max 28.05) | PDR 100 % | warned before 100 m: yes
+  car3:  173 m at t0 | t0->first rx   10.1 ms | network 1.43 ms (max 9.11) | PDR 100 % | warned before 100 m: yes
+  car4:  273 m at t0 | t0->first rx   10.7 ms | network 1.86 ms (max 10.75) | PDR 100 % | warned before 100 m: yes
+ECALL   sent 3.1 ms after t0 | ACK 11.9 ms after t0 | round trip 8.8 ms | 1 attempt(s)
+  car2: first message heard at 423 m from the ego
+  car3: first message heard at 173 m from the ego
+  car4: first message heard at 273 m from the ego
+POOLED  2 receivers within 300 m at t0 | PDR 100.0 % | network delay ms: p50 1.33  p95 2.81  p99 9.72  max 10.75
+  car2: accepted 82 (64 only via a relay) | duplicates dropped 88 | rejected 0
+  car3: accepted 82 (0 only via a relay) | duplicates dropped 91 | rejected 0
+  car4: accepted 82 (0 only via a relay) | duplicates dropped 95 | rejected 0
+RELAY   hazard re-broadcasts 169, suppressed 13 | eCalls forwarded 0, ACKs returned 0
+        eCall tx      attempt 1 at t0+    3.1 ms via rsu:10.0.0.101
+        eCall ack     attempt 1 at t0+   11.9 ms via 10.0.0.101
+================ s2_fail (--relay 1 --rsu-fail 1) ================
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 2ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+*** rsu1 wired rsu1-eth1 <-> psap psap-eth0: 100 Mbit/s, priority off, ping OK
+*** rsu2 wired rsu2-eth1 <-> psap psap-eth1: 100 Mbit/s, priority off, ping OK
+*** static ARP: car1 knows 6 neighbours (expected 6)
+*** rsu1 radio switched OFF at sim t=5.0 s
+*** Stopping 0 controllers
+*** Stopping 16 links
+*** Stopping switches/access points
+*** Stopping nodes
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+        other vehicles on the shoulder after the stop: 0 (must be 0)
+HAZARD  82 sent; t0 -> first transmission 4.9 ms (sender side)
+  car2:  423 m at t0 | t0->first rx   11.5 ms | network 9.25 ms (max 28.41) | PDR 100 % | warned before 100 m: yes
+  car3:  173 m at t0 | t0->first rx    6.2 ms | network 0.84 ms (max 1.68) | PDR 100 % | warned before 100 m: yes
+  car4:  273 m at t0 | t0->first rx    6.3 ms | network 1.31 ms (max 2.69) | PDR 100 % | warned before 100 m: yes
+ECALL   sent 3.2 ms after t0 | ACK 13.5 ms after t0 | round trip 10.4 ms | 1 attempt(s)
+  car2: first message heard at 423 m from the ego
+  car3: first message heard at 173 m from the ego
+  car4: first message heard at 273 m from the ego
+POOLED  2 receivers within 300 m at t0 | PDR 100.0 % | network delay ms: p50 0.99  p95 1.72  p99 2.20  max 2.69
+RSU     rsu1 radio switched OFF 5.0 s before t0
+  car2: accepted 82 (64 only via a relay) | duplicates dropped 92 | rejected 0
+  car3: accepted 82 (0 only via a relay) | duplicates dropped 90 | rejected 0
+  car4: accepted 82 (0 only via a relay) | duplicates dropped 94 | rejected 0
+RELAY   hazard re-broadcasts 170, suppressed 12 | eCalls forwarded 1, ACKs returned 1
+        eCall tx      attempt 1 at t0+    3.2 ms via relay:10.0.0.4
+        eCall ack     attempt 1 at t0+   13.5 ms via 10.0.0.4

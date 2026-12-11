@@ -1,0 +1,11 @@
+keys/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+.pio/
+*.log
+# datasets + own belt recordings (health data: never commit). A comment must be on its own line in .gitignore.
+data/
+firmware/common/build/

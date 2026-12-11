@@ -1,0 +1,66 @@
+================ s3_flood200 (--attack 1 --flood-pps 200) ================
+*** static ARP: car1 knows 7 neighbours (expected 7)
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+        other vehicles on the shoulder after the stop: 0 (must be 0)
+HAZARD  82 sent; t0 -> first transmission 3.9 ms (sender side)
+  car2:  423 m at t0 | t0->first rx 10002.4 ms | network 0.90 ms (max 1.49) | PDR 22 % | warned before 100 m: yes
+  car3:  173 m at t0 | t0->first rx   11.6 ms | network 1.60 ms (max 7.64) | PDR 100 % | warned before 100 m: yes
+  car4:  273 m at t0 | t0->first rx    4.6 ms | network 1.75 ms (max 4.45) | PDR 100 % | warned before 100 m: yes
+ECALL   sent 2.0 ms after t0 | ACK 16.9 ms after t0 | round trip 14.9 ms | 1 attempt(s)
+POOLED  2 receivers within 300 m at t0 | PDR 100.0 % | network delay ms: p50 1.58  p95 2.58  p99 4.86  max 7.64
+  car2: accepted 18 (0 only via a relay) | duplicates dropped 2 | rejected 1098
+  car3: accepted 82 (0 only via a relay) | duplicates dropped 17 | rejected 1088
+  car4: accepted 82 (0 only via a relay) | duplicates dropped 17 | rejected 1088
+        eCall tx      attempt 1 at t0+    2.0 ms via rsu:10.0.0.101
+        eCall ack     attempt 1 at t0+   16.9 ms via 10.0.0.101
+ATTACK  attacker 10.0.0.104, flood 200 frames/s; receptions by all receivers:
+  flood            sent  1000 | received  2995 | accepted   0 | rejected 100.0 % | bad_sig 2995
+  forged_key999    sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_sig 45
+  malformed_long   sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_len 45
+  malformed_short  sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_len 45
+  nokey            sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_sig 45
+  seq_replay       sent     2 | received     6 | accepted   0 | rejected 100.0 % | dup 6
+  stale_replay     sent    15 | received    45 | accepted   0 | rejected 100.0 % | dup 30, stale 15
+  tamper_cancel    sent    10 | received    30 | accepted   0 | rejected 100.0 % | bad_sig 30
+  tamper_pos       sent     3 | received     9 | accepted   0 | rejected 100.0 % | bad_sig 9
+  unknown_id999    sent    15 | received    45 | accepted   0 | rejected 100.0 % | unknown_station 45
+        harmful frames accepted: 0 (must be 0) | rejected 100.0 % of 3304 harmful receptions | seq_replay accepted 0 (genuine bytes, same effect as a relay)
+        not sent (no suitable recorded frame): {'seq_replay_skipped': 13, 'tamper_pos_skipped': 12, 'tamper_cancel_skipped': 5}
+FLOOD   1000 frames in 5.0 s (200 frames/s achieved), t0+0.5 s .. t0+5.5 s
+  car3 during flood          : PDR 100.0 % | delay p50 1.61 p95 2.46 max 5.56 ms
+  car3 10 Hz phase, no flood : PDR 100.0 % | delay p50 1.56 p95 4.90 max 7.64 ms
+  car4 during flood          : PDR 100.0 % | delay p50 1.89 p95 2.81 max 4.45 ms
+  car4 10 Hz phase, no flood : PDR 100.0 % | delay p50 1.60 p95 2.54 max 2.58 ms
+================ s3_flood1000 (--attack 1 --flood-pps 1000) ================
+*** static ARP: car1 knows 7 neighbours (expected 7)
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+        other vehicles on the shoulder after the stop: 0 (must be 0)
+HAZARD  82 sent; t0 -> first transmission 6.6 ms (sender side)
+  car2:  423 m at t0 | t0->first rx 10003.4 ms | network 1.12 ms (max 2.22) | PDR 22 % | warned before 100 m: yes
+  car3:  173 m at t0 | t0->first rx    7.2 ms | network 2.01 ms (max 6.64) | PDR 100 % | warned before 100 m: yes
+  car4:  273 m at t0 | t0->first rx    7.2 ms | network 2.12 ms (max 6.95) | PDR 100 % | warned before 100 m: yes
+ECALL   sent 3.3 ms after t0 | ACK 9.7 ms after t0 | round trip 6.4 ms | 1 attempt(s)
+POOLED  2 receivers within 300 m at t0 | PDR 100.0 % | network delay ms: p50 1.68  p95 4.78  p99 6.63  max 6.95
+  car2: accepted 18 (0 only via a relay) | duplicates dropped 2 | rejected 5081
+  car3: accepted 82 (0 only via a relay) | duplicates dropped 17 | rejected 5089
+  car4: accepted 82 (0 only via a relay) | duplicates dropped 17 | rejected 5089
+        eCall tx      attempt 1 at t0+    3.3 ms via rsu:10.0.0.101
+        eCall ack     attempt 1 at t0+    9.7 ms via 10.0.0.101
+ATTACK  attacker 10.0.0.104, flood 1000 frames/s; receptions by all receivers:
+  flood            sent  5001 | received 14980 | accepted   0 | rejected 100.0 % | bad_sig 14980
+  forged_key999    sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_sig 45
+  malformed_long   sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_len 45
+  malformed_short  sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_len 45
+  nokey            sent    15 | received    45 | accepted   0 | rejected 100.0 % | bad_sig 45
+  seq_replay       sent     2 | received     6 | accepted   0 | rejected 100.0 % | dup 6
+  stale_replay     sent    15 | received    45 | accepted   0 | rejected 100.0 % | dup 30, stale 15
+  tamper_cancel    sent    10 | received    30 | accepted   0 | rejected 100.0 % | bad_sig 30
+  tamper_pos       sent     3 | received     9 | accepted   0 | rejected 100.0 % | bad_sig 9
+  unknown_id999    sent    15 | received    45 | accepted   0 | rejected 100.0 % | unknown_station 45
+        harmful frames accepted: 0 (must be 0) | rejected 100.0 % of 15289 harmful receptions | seq_replay accepted 0 (genuine bytes, same effect as a relay)
+        not sent (no suitable recorded frame): {'seq_replay_skipped': 13, 'tamper_pos_skipped': 12, 'tamper_cancel_skipped': 5}
+FLOOD   5001 frames in 5.0 s (1001 frames/s achieved), t0+0.5 s .. t0+5.5 s
+  car3 during flood          : PDR 100.0 % | delay p50 2.03 p95 5.72 max 6.64 ms
+  car3 10 Hz phase, no flood : PDR 100.0 % | delay p50 0.75 p95 1.38 max 1.57 ms
+  car4 during flood          : PDR 100.0 % | delay p50 2.21 p95 4.90 max 6.95 ms
+  car4 10 Hz phase, no flood : PDR 100.0 % | delay p50 0.74 p95 1.04 max 1.11 ms

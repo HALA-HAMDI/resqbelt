@@ -1,0 +1,9 @@
+model,class,sensitivity,precision,f1,support
+gradient_boosting,normal,0.996,0.995,0.996,24694
+gradient_boosting,cardiac,0.991,0.999,0.995,2888
+gradient_boosting,seizure,0.996,0.996,0.996,2986
+gradient_boosting,artefact,0.962,0.958,0.960,3219
+random_forest,normal,0.999,0.995,0.997,24694
+random_forest,cardiac,0.996,0.999,0.998,2888
+random_forest,seizure,0.993,0.999,0.996,2986
+random_forest,artefact,0.959,0.979,0.969,3219

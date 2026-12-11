@@ -1,0 +1,95 @@
+# ResQBelt shared protocol — SINGLE SOURCE OF TRUTH.
+# Edit this file, then run:  python shared/gen_protocol.py
+# It regenerates shared/generated/protocol.h (firmware) and common/protocol.py (laptop).
+# Byte order: little-endian everywhere. Struct codes: B=u8 b=i8 H=u16 h=i16 I=u32 i=i32 f=float32
+
+version: 1
+
+enums:
+  DriverState: {NORMAL: 0, CHECKING: 1, ALERT: 2, UNRESPONSIVE: 3, UNKNOWN: 4, STOPPED: 5}
+  EventClass:  {NONE: 0, CARDIAC: 1, SEIZURE: 2, ARTEFACT: 3, SENSOR_FAULT: 4}
+  MrmPhase:    {NONE: 0, WARN: 1, HAZARD: 2, DECEL: 3, STOPPED: 4, ECALL: 5}
+  MrmReason:   {NONE: 0, MEDICAL_ALERT: 1, UNRESPONSIVE: 2, NO_SIGNS_OF_LIFE: 3, ECU_LOST: 4, MANUAL: 5}   # why FRDM #1 started the MRM
+  DriverResponse: {OK: 1, RESET: 2}   # DRIVER_RESPONSE.ok_pressed: 1 = driver pressed OK, 2 = service reset after a stop
+  HandsOn:     {"ON": 0, "OFF": 1, "ERRATIC": 2}
+  NodeId:      {BELT: 1, ECU: 2, SUP: 3, VGW: 4, V2X: 5}
+  IdsReason:   {BAD_MAC: 1, REPLAY: 2, LATE: 3, UNKNOWN_ID: 4, FLOOD: 5, BAD_LEN: 6, SPOOFED_ID: 7}   # SPOOFED_ID: a frame with a CAN id that only this node sends arrived from someone else
+
+# Timing contract (milliseconds). Matches the pitch.
+timing:
+  BLE_PERIOD_MS: 100            # one belt packet every 100 ms
+  BLE_LOST_MS: 500              # no packet for 500 ms -> link lost -> UNKNOWN path
+  SECOC_MAX_AGE_MS: 100         # secure CAN frame older than this -> rejected (LATE)
+  HEARTBEAT_PERIOD_MS: 200      # 5 Hz
+  HEARTBEAT_LOST_MS: 600        # 3 missed heartbeats -> node lost
+  DRIVE_CMD_LOST_MS: 500        # no speed command from the laptop -> VGW ramps the car to 0
+  TIME_SYNC_PERIOD_MS: 1000     # the laptop (ECU) is the time master: unix time in ms, low 32 bits
+  ALERT_MS: 4000                # "Are you OK?" window
+  HAZARD_MS: 500                # hazards on before slowing down
+  DECEL_MS: 5500                # gentle deceleration to 0 (alert -> stopped ~10 s)
+  ECALL_DELAY_MS: 500           # stopped -> emergency call
+  ECU_LOST_MS: 1000             # no MEDICAL_STATE for 1 s -> monitoring lost -> controlled stop if moving
+  NO_SIGNS_MS: 10000            # UNKNOWN (sensor fault) AND hands off/erratic for 10 s -> ask the driver
+  OK_HOLD_MS: 15000             # after the driver pressed OK, do not ask again for the same alert for 15 s
+  STOP_TARGET_MS: 10000         # MRM start -> car stopped
+  SEIZURE_DETECT_TARGET_MS: 3000
+
+# Secure CAN-FD frame (SecOC-style): [payload][counter u32][timestamp_ms u32][MAC 8 B]
+# MAC = AES-128-CMAC(key, can_id u16 || payload || counter || timestamp) truncated to 8 bytes.
+# Freshness counter = max(last_counter + 1, synced_time_ms): strictly increasing per CAN id, even after a reboot.
+# A node sends secured frames only after it has received one valid TIME_SYNC.
+secoc:
+  trailer_len: 16
+  mac_len: 8
+
+# CAN-FD messages (11-bit IDs, lower = higher priority). secured: true -> SecOC trailer appended.
+can:
+  TIME_SYNC:       {id: 0x040, from: ECU, secured: true,  rate: "1 Hz",  fields: [[master_time_ms, I]]}
+  STOP_CMD:        {id: 0x050, from: SUP, secured: true,  rate: event,   fields: [[reason, B], [target_decel_mm_s2, H]]}
+  MRM_PHASE:       {id: 0x060, from: SUP, secured: true,  rate: "10 Hz", fields: [[phase, B], [target_speed_kmh_x10, H], [hazard_on, B], [reason, B]]}
+  MEDICAL_STATE:   {id: 0x080, from: ECU, secured: true,  rate: "10 Hz", fields: [[state, B], [event_class, B], [confidence_pct, B], [hands, B], [sensor_ok, B], [hr_bpm, B], [resp_rpm, B]]}
+  DRIVER_RESPONSE: {id: 0x0A0, from: ECU, secured: true,  rate: event,   fields: [[ok_pressed, B]]}
+  DRIVE_CMD:       {id: 0x0C0, from: ECU, secured: true,  rate: "20 Hz", fields: [[speed_kmh_x10, H], [steer_pct, b]], note: "simulator speed mirrored on the physical car; no DRIVE_CMD for 500 ms -> VGW stops"}
+  VEHICLE_STATUS:  {id: 0x100, from: VGW, secured: true,  rate: "20 Hz", fields: [[speed_kmh_x10, H], [wheel_rpm, H], [lane_ok, B], [hands, B]]}
+  HEARTBEAT:       {id: 0x200, from: any, secured: true,  rate: "5 Hz",  fields: [[node, B], [uptime_ms, I], [status, B]], note: "actual id = 0x200 + node"}
+  IDS_ALERT:       {id: 0x300, from: SUP, secured: true,  rate: event,   fields: [[reason, B], [bad_can_id, H], [src_node, B]], note: "max 10/s; FLOOD sent at once when >= 20 frames are rejected within 1 s"}
+  DIAG:            {id: 0x7F0, from: any, secured: false, rate: event,   fields: [[code, B], [value, I]]}
+
+# Laptop <-> VGW (FRDM #2) over USB-CDC: COBS-encoded, 0x00 delimiter.
+# Decoded frame: [type u8][can_id u16][len u8][data ...][crc16-ccitt u16]
+usb:
+  baud: 115200                  # MCU-Link virtual COM port (LPUART0) of FRDM #2
+  types: {CAN_TX: 0, CAN_RX: 1, LOG: 2, HEARTBEAT: 3}
+
+# BLE belt packet, one notify every 100 ms.
+# Header (clear, used as AES-GCM AAD): ver u8, node_id u8, seq u32, t_ms u32
+# Body (encrypted): ecg[25] i16 (250 Hz) | imu[10] x {ax,ay,az,gx,gy,gz} i16 (100 Hz) | flags u8
+# Nonce (12 B) = node_id u8 || seq u32 || 7 zero bytes. Tag = 16 B.
+ble:
+  service_uuid: "6e400001-b5a3-f393-e0a9-e50e24dcca9e"
+  notify_uuid:  "6e400003-b5a3-f393-e0a9-e50e24dcca9e"
+  header_fmt: "<BBII"
+  ecg_per_packet: 25
+  imu_per_packet: 10
+  ecg_rate_hz: 250
+  imu_rate_hz: 100
+  flags: {LEADS_OFF: 0, LOW_BATTERY: 1, IMU_ERROR: 2}
+  # Units of the raw samples (belt firmware and medical ECU MUST both follow this):
+  ecg_units: "AD8232 output read by the ESP32 12-bit ADC (ADC1, 11 dB attenuation): raw counts 0..4095, baseline ~2048. ECG band 0.5-40 Hz."
+  imu_accel_lsb_per_g: 8192      # MPU9250 accelerometer range +/-4 g
+  imu_gyro_lsb_per_dps: 65.5     # MPU9250 gyroscope range +/-500 deg/s
+  imu_mounting: "on the shoulder-to-hip strap, over the sternum; +z points out of the chest, +y towards the shoulder anchor"
+
+# V2X (live demo = real radio).
+v2x:
+  # Signed hazard warning (DENM-like) over ESP-NOW, broadcast. Signature = ECDSA P-256 (64 B r||s) over all bytes before it.
+  HAZARD_WARNING:
+    fields: [[msg_type, B], [station_id, I], [seq, I], [timestamp_ms, I], [event_type, B], [lat_e7, i], [lon_e7, i], [heading_deg_x10, H], [speed_kmh_x10, H], [ttl_s, B]]
+    event_types: {MEDICAL_STOP: 1, STOPPED_VEHICLE: 2, CANCEL: 3}
+    sig_len: 64
+  # Emergency call (eCall/MSD-like) = JSON over MQTT with TLS (mutual auth) to the "emergency centre" laptop.
+  ECALL:
+    topic: "resqbelt/ecall"
+    ack_topic: "resqbelt/ecall/ack"
+    json_fields: [vehicle_id, timestamp_ms, lat, lon, heading_deg, speed_kmh, driver_state, event_class, hr_bpm, resp_rpm, mrm_phase, occupants]
+    retry_ms: 2000

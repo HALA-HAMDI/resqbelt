@@ -1,0 +1,71 @@
+{
+  "version": "20261204-38f4dfa-synth_48",
+  "classes": [
+    "artefact",
+    "cardiac",
+    "normal",
+    "seizure"
+  ],
+  "features": [
+    "hr_bpm",
+    "rr_cv",
+    "rmssd_ms",
+    "time_since_r_s",
+    "n_beats_4s",
+    "qrs_w_ms",
+    "r_amp_cv",
+    "beat_corr",
+    "alt_det",
+    "iso_frac",
+    "dom_freq_hz",
+    "spec_conc",
+    "lf_ratio",
+    "ecg_rms_mv",
+    "hf_rms_mv",
+    "hf_ratio",
+    "acc_dyn_rms",
+    "acc_dyn_rms_1s",
+    "acc_dyn_max",
+    "jerk_rms",
+    "gyro_rms",
+    "gyro_rms_1s",
+    "rhythm_ratio",
+    "rhythm_f_hz",
+    "rhythm_peak",
+    "rhythm_pow",
+    "vib_ratio",
+    "acorr_peak",
+    "active_frac",
+    "active_run_s",
+    "still_10s",
+    "resp_amp_mg",
+    "resp_amp_10s_mg",
+    "tilt_change_deg"
+  ],
+  "rows": 80586,
+  "rows_per_class": {
+    "normal": 59450,
+    "cardiac": 7072,
+    "seizure": 6196,
+    "artefact": 7868
+  },
+  "train_subjects": [
+    1000,
+    1047
+  ],
+  "data": "synthetic belt episodes",
+  "window": "features every 300 ms on 2-10 s sliding windows (ml/features.py)",
+  "sklearn": "1.9.1",
+  "top_features_rf": [
+    "hf_rms_mv",
+    "acc_dyn_max",
+    "beat_corr",
+    "gyro_rms",
+    "gyro_rms_1s",
+    "rhythm_pow",
+    "iso_frac",
+    "spec_conc",
+    "acc_dyn_rms",
+    "lf_ratio"
+  ]
+}

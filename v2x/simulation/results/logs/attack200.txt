@@ -1,0 +1,14 @@
+30 runs planned, 27 already done, 3 to do: about 4 min (0.1 h)
+[1/3] atk200_d30_s1_c2_bg5 ...
+/home/azzahamdi/resqbelt/v2x/run_experiments.py:209: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  A = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(run, "rx_car*.csv"))])
+   atk200_d30_s1_c2_bg5          84 s | PDR  90.0 % p50   8.67 p95   21.29 ms | warned 3/3 | eCall     9.3 ms (1 att, rsu) | bg 3.3 Mbit/s | CPU idle 59 %
+[2/3] atk200_d30_s2_c2_bg5 ...
+/home/azzahamdi/resqbelt/v2x/run_experiments.py:209: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  A = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(run, "rx_car*.csv"))])
+   atk200_d30_s2_c2_bg5          83 s | PDR  91.7 % p50  10.74 p95   20.56 ms | warned 3/3 | eCall    19.0 ms (1 att, rsu) | bg 2.2 Mbit/s | CPU idle 54 %
+[3/3] atk200_d30_s3_c2_bg5 ...
+/home/azzahamdi/resqbelt/v2x/run_experiments.py:209: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  A = pd.concat([pd.read_csv(f) for f in glob.glob(os.path.join(run, "rx_car*.csv"))])
+   atk200_d30_s3_c2_bg5          83 s | PDR  95.6 % p50   6.99 p95   17.75 ms | warned 3/3 | eCall    16.4 ms (1 att, rsu) | bg 1.3 Mbit/s | CPU idle 63 %
+Finished in 4 min. results/raw.csv: 54 runs

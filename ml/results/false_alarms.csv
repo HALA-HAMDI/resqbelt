@@ -1,0 +1,4 @@
+mode,hours,alert_onsets,alerts_per_hour,checking_onsets,checking_per_hour,unknown_onsets,artefact_events
+model+rules,3.21,2,0.62,3,0.9,2,115
+rules only,3.21,23,7.16,30,9.3,2,115
+model only,3.21,2,0.62,4,1.2,2,115

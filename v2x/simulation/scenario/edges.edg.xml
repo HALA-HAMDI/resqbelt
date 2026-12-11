@@ -1,0 +1,7 @@
+<edges>
+  <!-- fwd = direction of the ego. Lane 0 = hard shoulder: only vClass custom1 (the ego) may use it. -->
+  <edge id="fwd" from="W" to="E" numLanes="3" speed="19.4">
+    <lane index="0" allow="custom1" width="3.0"/>
+  </edge>
+  <edge id="bwd" from="E" to="W" numLanes="2" speed="19.4"/>
+</edges>

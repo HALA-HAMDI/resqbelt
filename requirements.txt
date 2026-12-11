@@ -1,0 +1,14 @@
+# Laptop side (Python 3.10+). Install: pip install -r requirements.txt
+pyyaml==6.0.3
+cryptography>=42,<51
+pyserial==3.5
+bleak>=0.22          # BLE receiver for the belt node
+numpy>=1.26
+scipy>=1.11
+paho-mqtt>=2.0       # encrypted emergency call (MQTT over TLS)
+pytest>=8
+scikit-learn>=1.4,<1.10   # medical classifier (model file saved with 1.9.x)
+joblib>=1.3
+wfdb>=4.1             # PhysioNet datasets (ml/datasets)
+matplotlib>=3.8       # live plots (belt_monitor) + result figures
+pygame>=2.5           # simulator + driver HMI (sim/simulator.py), wheel + PS5 gamepad

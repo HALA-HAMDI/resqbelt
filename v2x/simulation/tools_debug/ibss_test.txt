@@ -1,0 +1,18 @@
+sh iw reg set US
+car1 ip link set car1-wlan0 down
+car1 iw dev car1-wlan0 set type ibss
+car1 ip link set car1-wlan0 up
+car1 iw dev car1-wlan0 ibss join resq 5745
+car2 ip link set car2-wlan0 down
+car2 iw dev car2-wlan0 set type ibss
+car2 ip link set car2-wlan0 up
+car2 iw dev car2-wlan0 ibss join resq 5745
+sh sleep 6
+sh ip link set hwsim0 up
+car1 iw dev car1-wlan0 info
+car1 ping -c 3 10.0.0.2
+sh bash /home/azzahamdi/resqbelt/v2x/cap.sh &
+sh sleep 4
+car1 python3 /home/azzahamdi/resqbelt/v2x/tx.py
+sh sleep 22
+sh cat /home/azzahamdi/resqbelt/v2x/cap2.txt

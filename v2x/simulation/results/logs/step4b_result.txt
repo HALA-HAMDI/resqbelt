@@ -1,0 +1,35 @@
+===== s4t_d60_c3: 118 s wall | min available RAM 1392 MB | min CPU idle 0 % | median CPU idle 47 %
+*** 69 apps ready after 18.3 s, starting the scenario
+*** rsu1 radio switched OFF at sim t=5.0 s
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+HAZARD  72 sent; t0 -> first transmission 6.6 ms (sender side)
+ECALL   sent 5.9 ms after t0 | ACK 12088.8 ms after t0 | round trip 12082.8 ms | 7 attempt(s)
+POOLED  36 receivers within 300 m at t0 | PDR 50.0 % | network delay ms: p50 18.21  p95 78.55  p99 131.29  max 147.64
+BG      background throughput received: 7.77 Mbit/s (mean of 27 full seconds)
+BGW     wired background received (psap1): 9.56 Mbit/s
+BGW     wired background received (psap2): 9.55 Mbit/s
+CTL     throttled 100 % of the time | state switches 1 | avg probe RTT 86.6 ms (max 300.5)
+RSU     rsu1 radio switched OFF 4.9 s before t0
+RELAY   hazard re-broadcasts 794, suppressed 212 | eCalls forwarded 4, ACKs returned 3
+        eCall tx      attempt 1 at t0+    5.9 ms via relay:10.0.0.28
+        eCall noroute attempt 2 at t0+ 2025.2 ms via noroute
+        eCall tx      attempt 3 at t0+ 4007.1 ms via relay:10.0.0.5
+        eCall noroute attempt 4 at t0+ 6025.5 ms via noroute
+        eCall tx      attempt 5 at t0+ 8004.9 ms via relay:10.0.0.60
+        eCall tx      attempt 6 at t0+10004.8 ms via relay:10.0.0.60
+        eCall tx      attempt 7 at t0+12005.2 ms via relay:10.0.0.61
+        eCall ack     attempt 7 at t0+12088.8 ms via 10.0.0.61
+===== s4t_d60_c1: 123 s wall | min available RAM 1389 MB | min CPU idle 0 % | median CPU idle 51 %
+*** 69 apps ready after 14.4 s, starting the scenario
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+HAZARD  72 sent; t0 -> first transmission 5.1 ms (sender side)
+ECALL   sent 2.8 ms after t0 | ACK 4312.2 ms after t0 | round trip 4309.4 ms | 3 attempt(s)
+POOLED  36 receivers within 300 m at t0 | PDR 75.9 % | network delay ms: p50 131.52  p95 186.35  p99 206.34  max 228.89
+BG      background throughput received: 5.41 Mbit/s (mean of 28 full seconds)
+BGW     wired background received (psap1): 9.49 Mbit/s
+BGW     wired background received (psap2): 9.51 Mbit/s
+CTL     throttled 100 % of the time | state switches 1 | avg probe RTT 127.5 ms (max 282.8)
+        eCall tx      attempt 1 at t0+    2.8 ms via rsu:10.0.0.101
+        eCall tx      attempt 2 at t0+ 2004.7 ms via rsu:10.0.0.101
+        eCall tx      attempt 3 at t0+ 4004.7 ms via rsu:10.0.0.101
+        eCall ack     attempt 3 at t0+ 4312.2 ms via 10.0.0.101

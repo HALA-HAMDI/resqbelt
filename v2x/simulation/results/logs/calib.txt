@@ -1,0 +1,17 @@
+4 runs planned, 0 already done, 4 to do: about 9 min (0.1 h)
+[1/4] d60_s1_c1_bg0 ...
+   d60_s1_c1_bg0                111 s | PDR  97.3 % p50   4.13 p95   10.67 ms | warned 6/6 | eCall  6111.7 ms (4 att, rsu) | bg nan Mbit/s | CPU idle 46 %
+[2/4] d60_s1_c1_bg2 ...
+   d60_s1_c1_bg2                109 s | PDR  94.5 % p50   6.09 p95   47.00 ms | warned 6/6 | eCall  2113.2 ms (2 att, rsu) | bg 1.9 Mbit/s | CPU idle 42 %
+[3/4] d60_s1_c1_bg5 ...
+   d60_s1_c1_bg5                117 s | PDR  99.8 % p50   4.45 p95   17.05 ms | warned 6/6 | eCall   113.3 ms (1 att, rsu) | bg 4.9 Mbit/s | CPU idle 43 %
+[4/4] d60_s1_c1_bg10 ...
+   d60_s1_c1_bg10               112 s | PDR  97.4 % p50 114.92 p95  159.97 ms | warned 6/6 | eCall  8114.1 ms (5 att, rsu) | bg 7.8 Mbit/s | CPU idle 66 %
+Finished in 8 min. results/raw.csv: 4 runs
+
+CALIBRATION (60 cars, config 1): pick the highest background where the emulator keeps up
+  (background received close to offered, hazard p50 a few ms, CPU idle > 20 %)
+  bg    0 Mbit/s offered -> received   nan | PDR  97.3 % | p50   4.13 p95   10.67 ms | CPU idle median 46 %
+  bg    2 Mbit/s offered -> received  1.94 | PDR  94.5 % | p50   6.09 p95   47.00 ms | CPU idle median 42 %
+  bg    5 Mbit/s offered -> received  4.92 | PDR  99.8 % | p50   4.45 p95   17.05 ms | CPU idle median 43 %
+  bg   10 Mbit/s offered -> received  7.75 | PDR  97.4 % | p50 114.92 p95  159.97 ms | CPU idle median 66 %

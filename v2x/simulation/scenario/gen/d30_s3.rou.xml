@@ -1,0 +1,37 @@
+<routes>
+  <vType id="ego" vClass="custom1" guiShape="passenger" width="1.8" length="4.5" maxSpeed="11.11" accel="2.0" decel="2.0" emergencyDecel="4.5" sigma="0" lcStrategic="0"/>
+  <vType id="car" vClass="passenger" length="4.5" maxSpeed="13.89" accel="2.6" decel="4.5" sigma="0.3"/>
+  <route id="r" edges="fwd"/>
+  <route id="rb" edges="bwd"/>
+  <vehicle id="0" type="ego" route="r" depart="0" departPos="700" departLane="1" departSpeed="11.11"/>
+  <vehicle id="1" type="car" route="r" depart="0" departPos="434.4" departLane="1" departSpeed="max"/>
+  <vehicle id="2" type="car" route="r" depart="0" departPos="909.7" departLane="2" departSpeed="max"/>
+  <vehicle id="3" type="car" route="r" depart="0" departPos="718.4" departLane="2" departSpeed="max"/>
+  <vehicle id="4" type="car" route="r" depart="0" departPos="897.4" departLane="1" departSpeed="max"/>
+  <vehicle id="5" type="car" route="r" depart="0" departPos="525.0" departLane="1" departSpeed="max"/>
+  <vehicle id="6" type="car" route="r" depart="0" departPos="1167.8" departLane="1" departSpeed="max"/>
+  <vehicle id="7" type="car" route="r" depart="0" departPos="687.7" departLane="2" departSpeed="max"/>
+  <vehicle id="8" type="car" route="r" depart="0" departPos="275.2" departLane="2" departSpeed="max"/>
+  <vehicle id="9" type="car" route="r" depart="0" departPos="797.7" departLane="1" departSpeed="max"/>
+  <vehicle id="10" type="car" route="r" depart="0" departPos="318.9" departLane="2" departSpeed="max"/>
+  <vehicle id="11" type="car" route="r" depart="0" departPos="223.8" departLane="2" departSpeed="max"/>
+  <vehicle id="12" type="car" route="r" depart="0" departPos="938.1" departLane="2" departSpeed="max"/>
+  <vehicle id="13" type="car" route="r" depart="0" departPos="495.3" departLane="1" departSpeed="max"/>
+  <vehicle id="14" type="car" route="r" depart="0" departPos="1048.7" departLane="2" departSpeed="max"/>
+  <vehicle id="15" type="car" route="r" depart="0" departPos="362.4" departLane="2" departSpeed="max"/>
+  <vehicle id="16" type="car" route="rb" depart="0" departPos="1357.3" departLane="0" departSpeed="max"/>
+  <vehicle id="17" type="car" route="rb" depart="0" departPos="1319.0" departLane="0" departSpeed="max"/>
+  <vehicle id="18" type="car" route="rb" depart="0" departPos="1207.9" departLane="0" departSpeed="max"/>
+  <vehicle id="19" type="car" route="rb" depart="0" departPos="1495.9" departLane="0" departSpeed="max"/>
+  <vehicle id="20" type="car" route="rb" depart="0" departPos="881.8" departLane="1" departSpeed="max"/>
+  <vehicle id="21" type="car" route="rb" depart="0" departPos="1465.1" departLane="1" departSpeed="max"/>
+  <vehicle id="22" type="car" route="rb" depart="0" departPos="1240.3" departLane="1" departSpeed="max"/>
+  <vehicle id="23" type="car" route="rb" depart="0" departPos="1337.7" departLane="1" departSpeed="max"/>
+  <vehicle id="24" type="car" route="rb" depart="0" departPos="771.4" departLane="1" departSpeed="max"/>
+  <vehicle id="25" type="car" route="rb" depart="0" departPos="953.2" departLane="0" departSpeed="max"/>
+  <vehicle id="26" type="car" route="rb" depart="0" departPos="714.9" departLane="0" departSpeed="max"/>
+  <vehicle id="27" type="car" route="rb" depart="0" departPos="1423.6" departLane="1" departSpeed="max"/>
+  <vehicle id="28" type="car" route="rb" depart="0" departPos="838.2" departLane="1" departSpeed="max"/>
+  <vehicle id="29" type="car" route="rb" depart="0" departPos="562.2" departLane="0" departSpeed="max"/>
+  <vehicle id="30" type="car" route="rb" depart="0" departPos="1059.7" departLane="1" departSpeed="max"/>
+</routes>

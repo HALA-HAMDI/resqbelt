@@ -1,0 +1,14 @@
+attack,goal,frames,expected,ids_frdm1,rejected_frdm2,effect,result
+stop,stop the car with a fake STOP command,5,SPOOFED_ID (FRDM #1 owns 0x050) / BAD_MAC at FRDM #2,SPOOFED_ID x5,BAD_MAC x5,"car keeps driving: speed 40-40 km/h, MRM NONE",PASS
+drive,make the car speed up to 120 km/h (fake DRIVE_CMD),10,BAD_MAC,BAD_MAC x7,BAD_MAC x10,"speed unchanged: speed 40-40 km/h, MRM NONE",PASS
+medical,fake a medical emergency (UNRESPONSIVE) -> needless stop,20,BAD_MAC,BAD_MAC x14,BAD_MAC x20,"no 'Are you OK?', no stop: speed 40-40 km/h, MRM NONE",PASS
+tamper,change a real speed command from 40 to 120 km/h in transit,10,BAD_MAC,BAD_MAC x8,BAD_MAC x10,"speed unchanged: speed 40-40 km/h, MRM NONE",PASS
+spoof,send a fake VEHICLE_STATUS 'speed 0' with FRDM #2's id,10,BAD_MAC / SPOOFED_ID at FRDM #2,BAD_MAC x7,SPOOFED_ID x10,"car keeps driving: speed 40-40 km/h, MRM NONE",PASS
+flood,overload the bus and the IDS (1200 frames in 3 s),1200,FLOOD,"FLOOD x3, SPOOFED_ID x8, UNKNOWN_ID x20","BAD_MAC x300, UNKNOWN_ID x900","car keeps driving, both boards alive, no fail-safe: speed 40-40 km/h, MRM NONE",PASS
+ok,cancel the 'Are you OK?' question for the driver (fake OK),5,BAD_MAC,BAD_MAC x5,BAD_MAC x5,question NOT cancelled: HAZARD 4.0 s after 'Are you OK?' (expected 4 s),PASS
+reset,restart a car stopped after an emergency (fake RESET),5,BAD_MAC,BAD_MAC x5,BAD_MAC x5,"car stays stopped: speed max 0 km/h, MRM ECALL",PASS
+late,deliver a real RESET 300 ms late (man-in-the-middle delay),1,LATE,LATE x1,LATE x1,"car stays stopped: speed max 0 km/h, MRM ECALL",PASS
+replay-stop,re-send a recorded real STOP command,3,SPOOFED_ID / REPLAY at FRDM #2,SPOOFED_ID x3,REPLAY x3,"car keeps driving: speed 40-40 km/h, MRM NONE",PASS
+replay-mrm,re-send a recorded real MRM_PHASE = ECALL,3,SPOOFED_ID / REPLAY at FRDM #2,SPOOFED_ID x3,REPLAY x3,"car keeps driving: speed 40-40 km/h, MRM NONE",PASS
+replay-alert,re-send recorded real MEDICAL_STATE = ALERT frames,10,REPLAY,REPLAY x6,REPLAY x10,"no 'Are you OK?', no stop: speed 40-40 km/h, MRM NONE",PASS
+replay-reset,re-send a recorded real RESET to restart a stopped car,3,REPLAY,REPLAY x3,REPLAY x3,"car stays stopped: speed max 0 km/h, MRM ECALL",PASS

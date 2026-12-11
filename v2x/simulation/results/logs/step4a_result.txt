@@ -1,0 +1,35 @@
+d10_s1: 11 vehicles (ego + 5 W->E + 5 E->W) -> scenario/gen/d10_s1.sumocfg
+d60_s1: 61 vehicles (ego + 30 W->E + 30 E->W) -> scenario/gen/d60_s1.sumocfg
+===== s4t_d10_c1: 61 s wall | min available RAM 1403 MB | min CPU idle 16 %
+*** Creating nodes: 11 vehicles from d10_s1.sumocfg
+*** static ARP: car1 knows 16 neighbours (expected 16)
+*** 19 apps ready after 4.5 s, starting the scenario
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+HAZARD  72 sent; t0 -> first transmission 17.1 ms (sender side)
+ECALL   sent 6.6 ms after t0 | ACK 164.3 ms after t0 | round trip 157.7 ms | 1 attempt(s)
+POOLED  6 receivers within 300 m at t0 | PDR 85.0 % | network delay ms: p50 35.47  p95 44.47  p99 46.52  max 47.33
+BG      background throughput received: 20.01 Mbit/s (mean of 26 full seconds)
+BGW     wired background received (psap1): 9.66 Mbit/s
+BGW     wired background received (psap2): 9.66 Mbit/s
+CTL     throttled 79 % of the time | state switches 1 | avg probe RTT 49.6 ms (max 90.9)
+        eCall tx      attempt 1 at t0+    6.6 ms via rsu:10.0.0.101
+        eCall ack     attempt 1 at t0+  164.3 ms via 10.0.0.101
+===== s4t_d60_c3: 136 s wall | min available RAM 742 MB | min CPU idle 0 %
+*** Creating nodes: 61 vehicles from d60_s1.sumocfg
+*** static ARP: car1 knows 66 neighbours (expected 66)
+*** 69 apps ready after 17.3 s, starting the scenario
+*** rsu1 radio switched OFF at sim t=5.0 s
+/home/azzahamdi/resqbelt/v2x/quick_report.py:110: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  r = pd.concat(rel)
+EGO     stopped 5.6 s after t0 (target 5.5 s) at x=840 m, on the hard shoulder (lane 0, y=92.1; crossed the lane line 1.6 s after t0)
+HAZARD  72 sent; t0 -> first transmission 60.2 ms (sender side)
+ECALL   sent 17.2 ms after t0 | ACK 169.8 ms after t0 | round trip 152.6 ms | 1 attempt(s)
+POOLED  36 receivers within 300 m at t0 | PDR 83.2 % | network delay ms: p50 7.93  p95 34.64  p99 127.73  max 147.07
+BG      background throughput received: 7.51 Mbit/s (mean of 27 full seconds)
+BGW     wired background received (psap1): 9.64 Mbit/s
+BGW     wired background received (psap2): 9.66 Mbit/s
+CTL     throttled 98 % of the time | state switches 2 | avg probe RTT 91.2 ms (max 300.0)
+RSU     rsu1 radio switched OFF 4.5 s before t0
+RELAY   hazard re-broadcasts 1826, suppressed 633 | eCalls forwarded 1, ACKs returned 1
+        eCall tx      attempt 1 at t0+   17.2 ms via relay:10.0.0.54
+        eCall ack     attempt 1 at t0+  169.8 ms via 10.0.0.54

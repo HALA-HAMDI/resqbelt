@@ -1,0 +1,4 @@
+<configuration>
+  <input><net-file value="road.net.xml"/><route-files value="minimal.rou.xml"/></input>
+  <time><begin value="0"/><end value="120"/></time>
+</configuration>

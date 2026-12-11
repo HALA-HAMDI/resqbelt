@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-10T16:40:21.782477+01:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="nodes.nod.xml"/>
+        <edge-files value="edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="road.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,100.00,2000.00,100.00" origBoundary="0.00,100.00,2000.00,100.00" projParameter="!"/>
+
+    <edge id="bwd" from="E" to="W" priority="-1">
+        <lane id="bwd_0" index="0" speed="19.40" length="2000.00" shape="2000.00,104.80 0.00,104.80"/>
+        <lane id="bwd_1" index="1" speed="19.40" length="2000.00" shape="2000.00,101.60 0.00,101.60"/>
+    </edge>
+    <edge id="fwd" from="W" to="E" priority="-1">
+        <lane id="fwd_0" index="0" allow="custom1" speed="19.40" length="2000.00" width="3.00" shape="0.00,92.10 2000.00,92.10"/>
+        <lane id="fwd_1" index="1" speed="19.40" length="2000.00" shape="0.00,95.20 2000.00,95.20"/>
+        <lane id="fwd_2" index="2" speed="19.40" length="2000.00" shape="0.00,98.40 2000.00,98.40"/>
+    </edge>
+
+    <junction id="E" type="dead_end" x="2000.00" y="100.00" incLanes="fwd_0 fwd_1 fwd_2" intLanes="" shape="2000.00,100.00 2000.00,90.60 2000.00,100.00"/>
+    <junction id="W" type="dead_end" x="0.00" y="100.00" incLanes="bwd_0 bwd_1" intLanes="" shape="0.00,100.00 0.00,106.40 0.00,100.00"/>
+
+</net>

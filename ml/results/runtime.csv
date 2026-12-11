@@ -1,0 +1,11 @@
+metric,value
+updates,2.835e+05
+mean_ms,6.346
+p50_ms,6.101
+p95_ms,9.455
+p99_ms,10.85
+max_ms,102.7
+budget_ms,20
+share_over_budget,0.0003916
+predict_ms_gradient_boosting,2.646
+predict_ms_random_forest,9.461

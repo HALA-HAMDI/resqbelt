@@ -1,0 +1,4 @@
+metric,value
+mae_rpm,1.32
+median_abs_err_rpm,0.92
+within_3rpm,0.925

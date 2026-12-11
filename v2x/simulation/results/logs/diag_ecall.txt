@@ -1,0 +1,160 @@
+=== d10_s3_c3_bg5: ACK 8014 ms after t0, 5 attempts
+   t0     +1.9 ms  ego    noroute #1 via noroute
+   t0  +2004.2 ms  ego    noroute #2 via noroute
+   t0  +4004.0 ms  ego    noroute #3 via noroute
+   t0  +6005.4 ms  ego    noroute #4 via noroute
+   t0  +8003.9 ms  ego    tx #5 via relay:10.0.0.10
+   t0  +8006.1 ms  car10  ecall_fwd <bound method Series.info of wall_ms    1796972655907.7229
+event               ecall_fwd
+info          car1>10.0.0.103
+Name: 62, dtype: object>
+   t0  +8007.5 ms  rsu2   up car1
+   t0  +8009.8 ms  psap   received (from 10.2.0.1)
+   t0  +8012.1 ms  rsu2   down car1
+   t0  +8013.0 ms  car10  ecall_ack_fwd <bound method Series.info of wall_ms    1796972655914.541992
+event             ecall_ack_fwd
+info                       car1
+Name: 63, dtype: object>
+   t0  +8014.2 ms  ego    ack #5 via 10.0.0.10
+=== d10_s5_c3_bg5: ACK 8015 ms after t0, 5 attempts
+   t0     +1.9 ms  ego    tx #1 via relay:10.0.0.10
+   t0  +2005.9 ms  ego    noroute #2 via noroute
+   t0  +4003.6 ms  ego    noroute #3 via noroute
+   t0  +6003.5 ms  ego    noroute #4 via noroute
+   t0  +8005.0 ms  ego    tx #5 via relay:10.0.0.2
+   t0  +8006.5 ms  car2   ecall_fwd <bound method Series.info of wall_ms    1796974381796.300049
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 1, dtype: object>
+   t0  +8007.7 ms  rsu2   up car1
+   t0  +8009.8 ms  psap   received (from 10.2.0.1)
+   t0  +8012.4 ms  rsu2   down car1
+   t0  +8013.3 ms  car2   ecall_ack_fwd <bound method Series.info of wall_ms    1796974381803.087891
+event             ecall_ack_fwd
+info                       car1
+Name: 2, dtype: object>
+   t0  +8014.6 ms  ego    ack #5 via 10.0.0.2
+=== d30_s2_c2_bg5: ACK 2017 ms after t0, 2 attempts
+   t0     +3.1 ms  ego    tx #1 via rsu:10.0.0.101
+   t0  +2005.5 ms  ego    tx #2 via rsu:10.0.0.101
+   t0  +2010.8 ms  rsu1   up car1
+   t0  +2013.2 ms  psap   received (from 10.1.0.1)
+   t0  +2015.7 ms  rsu1   down car1
+   t0  +2017.0 ms  ego    ack #2 via 10.0.0.101
+=== d30_s4_c3_bg5: ACK 2025 ms after t0, 2 attempts
+   t0     +1.2 ms  ego    tx #1 via relay:10.0.0.7
+   t0     +2.2 ms  car7   ecall_fwd <bound method Series.info of wall_ms    1796973784391.618896
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 0, dtype: object>
+   t0     +3.6 ms  rsu2   up car1
+   t0     +5.7 ms  psap   received (from 10.2.0.1)
+   t0     +8.3 ms  rsu2   down car1
+   t0  +2003.2 ms  ego    tx #2 via relay:10.0.0.27
+   t0  +2012.2 ms  car27  ecall_fwd <bound method Series.info of wall_ms    1796973786401.695068
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 20, dtype: object>
+   t0  +2014.7 ms  rsu2   up car1
+   t0  +2016.8 ms  psap   received (from 10.2.0.1)
+   t0  +2019.4 ms  rsu2   down car1
+   t0  +2021.0 ms  car27  ecall_ack_fwd <bound method Series.info of wall_ms    1796973786410.437988
+event             ecall_ack_fwd
+info                       car1
+Name: 21, dtype: object>
+   t0  +2025.5 ms  ego    ack #2 via 10.0.0.27
+=== d60_s2_c2_bg5: ACK 2018 ms after t0, 2 attempts
+   t0     +1.8 ms  ego    tx #1 via rsu:10.0.0.101
+   t0  +2003.5 ms  ego    tx #2 via rsu:10.0.0.101
+   t0  +2012.3 ms  rsu1   up car1
+   t0  +2014.8 ms  psap   received (from 10.1.0.1)
+   t0  +2017.1 ms  rsu1   down car1
+   t0  +2018.1 ms  ego    ack #2 via 10.0.0.101
+=== d60_s3_c3_bg5: ACK 10046 ms after t0, 6 attempts
+   t0     +2.7 ms  ego    tx #1 via relay:10.0.0.19
+   t0  +2007.0 ms  ego    tx #2 via relay:10.0.0.19
+   t0  +2012.7 ms  car19  ecall_fwd <bound method Series.info of wall_ms    1796973255971.100098
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 19, dtype: object>
+   t0  +2015.6 ms  rsu2   up car1
+   t0  +2017.8 ms  psap   received (from 10.2.0.1)
+   t0  +2020.8 ms  rsu2   down car1
+   t0  +2033.1 ms  car19  ecall_ack_fwd <bound method Series.info of wall_ms    1796973255991.500977
+event             ecall_ack_fwd
+info                       car1
+Name: 21, dtype: object>
+   t0  +4004.1 ms  ego    tx #3 via relay:10.0.0.16
+   t0  +6006.6 ms  ego    tx #4 via relay:10.0.0.56
+   t0  +6014.2 ms  car56  ecall_noroute <bound method Series.info of wall_ms    1796973259972.564941
+event             ecall_noroute
+info                       car1
+Name: 57, dtype: object>
+   t0  +8004.4 ms  ego    tx #5 via relay:10.0.0.19
+   t0  +8015.1 ms  car19  ecall_fwd <bound method Series.info of wall_ms    1796973261973.452881
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 62, dtype: object>
+   t0 +10006.1 ms  ego    tx #6 via relay:10.0.0.35
+   t0 +10018.7 ms  car35  ecall_fwd <bound method Series.info of wall_ms    1796973263977.024902
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 61, dtype: object>
+   t0 +10030.0 ms  rsu2   up car1
+   t0 +10032.1 ms  psap   received (from 10.2.0.1)
+   t0 +10035.1 ms  rsu2   down car1
+   t0 +10045.2 ms  car35  ecall_ack_fwd <bound method Series.info of wall_ms    1796973264003.564941
+event             ecall_ack_fwd
+info                       car1
+Name: 63, dtype: object>
+   t0 +10046.1 ms  ego    ack #6 via 10.0.0.35
+=== d60_s4_c3_bg5: ACK 8078 ms after t0, 5 attempts
+   t0     +5.0 ms  ego    tx #1 via relay:10.0.0.15
+   t0    +11.6 ms  car15  ecall_fwd <bound method Series.info of wall_ms    1796974181317.333008
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 0, dtype: object>
+   t0  +2015.6 ms  ego    tx #2 via relay:10.0.0.59
+   t0  +2025.9 ms  car59  ecall_fwd <bound method Series.info of wall_ms    1796974183331.618896
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 13, dtype: object>
+   t0  +2065.5 ms  rsu2   up car1
+   t0  +2068.0 ms  psap   received (from 10.2.0.1)
+   t0  +2070.2 ms  rsu2   down car1
+   t0  +4006.8 ms  ego    tx #3 via relay:10.0.0.25
+   t0  +4015.6 ms  car25  ecall_fwd <bound method Series.info of wall_ms    1796974185321.310059
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 32, dtype: object>
+   t0  +4020.8 ms  rsu2   up car1
+   t0  +4024.9 ms  psap   received (from 10.2.0.1)
+   t0  +4030.7 ms  rsu2   down car1
+   t0  +6007.0 ms  ego    tx #4 via relay:10.0.0.8
+   t0  +6016.1 ms  car8   ecall_fwd <bound method Series.info of wall_ms    1796974187321.87793
+event                ecall_fwd
+info           car1>10.0.0.103
+Name: 51, dtype: object>
+   t0  +6029.0 ms  rsu2   up car1
+   t0  +6031.4 ms  psap   received (from 10.2.0.1)
+   t0  +6033.6 ms  rsu2   down car1
+   t0  +8010.7 ms  ego    tx #5 via relay:10.0.0.25
+   t0  +8020.4 ms  car25  ecall_fwd <bound method Series.info of wall_ms    1796974189326.159912
+event                 ecall_fwd
+info            car1>10.0.0.103
+Name: 54, dtype: object>
+   t0  +8039.2 ms  rsu2   up car1
+   t0  +8041.4 ms  psap   received (from 10.2.0.1)
+   t0  +8044.1 ms  rsu2   down car1
+   t0  +8076.4 ms  car25  ecall_ack_fwd <bound method Series.info of wall_ms    1796974189382.1521
+event           ecall_ack_fwd
+info                     car1
+Name: 56, dtype: object>
+   t0  +8078.1 ms  ego    ack #5 via 10.0.0.25
+=== d60_s5_c2_bg5: ACK 2018 ms after t0, 2 attempts
+   t0     +4.6 ms  ego    tx #1 via rsu:10.0.0.101
+   t0  +2008.0 ms  ego    tx #2 via rsu:10.0.0.101
+   t0  +2013.5 ms  rsu1   up car1
+   t0  +2015.6 ms  psap   received (from 10.1.0.1)
+   t0  +2017.9 ms  rsu1   down car1
+   t0  +2018.5 ms  ego    ack #2 via 10.0.0.101

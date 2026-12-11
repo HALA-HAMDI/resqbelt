@@ -1,0 +1,11 @@
+<routes>
+  <!-- ego: vClass custom1 = a normal car that is ALSO allowed on the hard shoulder (fwd lane 0) -->
+  <vType id="ego" vClass="custom1" guiShape="passenger" width="1.8" length="4.5" maxSpeed="11.11" accel="2.0" decel="2.0" emergencyDecel="4.5" sigma="0" lcStrategic="0"/>
+  <vType id="car" vClass="passenger" length="4.5" maxSpeed="13.89" accel="2.6" decel="4.5" sigma="0.3"/>
+  <route id="r" edges="fwd"/>
+  <!-- driving lanes are now 1 (right) and 2 (left); lane 0 is the shoulder -->
+  <vehicle id="3" type="car" route="r" depart="0" departPos="400" departLane="2" departSpeed="13.89"/>
+  <vehicle id="2" type="car" route="r" depart="0" departPos="500" departLane="1" departSpeed="13.89"/>
+  <vehicle id="1" type="car" route="r" depart="0" departPos="250" departLane="2" departSpeed="13.89"/>
+  <vehicle id="0" type="ego" route="r" depart="0" departPos="700" departLane="1" departSpeed="11.11"/>
+</routes>

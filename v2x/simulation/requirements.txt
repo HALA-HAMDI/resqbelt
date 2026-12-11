@@ -1,0 +1,13 @@
+# Python packages for root's python3:  sudo pip install -r requirements.txt --break-system-packages
+cryptography==41.0.7
+numpy==1.26.4
+pandas==2.1.4+dfsg
+matplotlib==3.6.3
+traci==1.28.0
+sumolib==1.28.0
+PyYAML==6.0.1
+
+# System software (not pip):
+# Eclipse SUMO sumo 1.28.0  (SUMO_HOME=/usr/share/sumo)
+# Mininet-WiFi from source, git 90c2d1df (~/mininet-wifi), with wmediumd
+# tshark (only for debugging)

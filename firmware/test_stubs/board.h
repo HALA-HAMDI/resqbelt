@@ -1,0 +1,2 @@
+#pragma once
+#define BOARD_DEBUG_UART_CLK_FREQ 12000000u

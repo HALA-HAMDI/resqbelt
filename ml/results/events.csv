@@ -1,0 +1,1021 @@
+mode,subject,kind,label,duration_s,detected,latency_s,unresponsive,wrong_class,false_emergency,false_alarm,checking
+model+rules,5000,laugh,artefact,1.6,,,,,,False,False
+model+rules,5000,laugh,artefact,3.7,,,,,,False,False
+model+rules,5000,cough,artefact,3.0,,,,,,False,False
+model+rules,5000,bump,artefact,2.0,,,,,,False,False
+model+rules,5000,bump,artefact,2.0,,,,,,False,False
+model+rules,5000,belt_adjust,artefact,3.3,,,,,,False,False
+model+rules,5000,rough_road,artefact,11.7,,,,,,False,False
+model+rules,5000,stress,normal,37.4,,,,,,False,False
+model+rules,5000,seizure,seizure,47.8,True,2.1,True,False,,,
+model+rules,5000,pause,cardiac,13.0,True,2.83,True,False,,,
+model+rules,5000,vt,cardiac,10.1,True,2.9,False,False,,,
+model+rules,5000,vf,cardiac,17.3,True,2.3,True,False,,,
+model+rules,5000,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5000,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5000,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5000,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5000,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5001,laugh,artefact,3.0,,,,,,False,False
+model+rules,5001,laugh,artefact,6.1,,,,,,False,False
+model+rules,5001,cough,artefact,3.2,,,,,,False,False
+model+rules,5001,bump,artefact,2.0,,,,,,False,False
+model+rules,5001,bump,artefact,2.0,,,,,,False,False
+model+rules,5001,belt_adjust,artefact,3.4,,,,,,False,False
+model+rules,5001,rough_road,artefact,16.1,,,,,,False,False
+model+rules,5001,stress,normal,32.5,,,,,,False,False
+model+rules,5001,seizure,seizure,53.4,True,2.0,True,False,,,
+model+rules,5001,pause,cardiac,11.0,True,2.85,True,False,,,
+model+rules,5001,vt,cardiac,19.2,True,2.2,False,False,,,
+model+rules,5001,vf,cardiac,17.4,True,2.2,True,False,,,
+model+rules,5001,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5001,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5001,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5001,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5001,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5002,laugh,artefact,1.9,,,,,,False,False
+model+rules,5002,laugh,artefact,4.2,,,,,,False,False
+model+rules,5002,cough,artefact,2.6,,,,,,False,False
+model+rules,5002,bump,artefact,2.0,,,,,,False,False
+model+rules,5002,bump,artefact,2.0,,,,,,False,False
+model+rules,5002,belt_adjust,artefact,2.4,,,,,,False,False
+model+rules,5002,rough_road,artefact,17.4,,,,,,False,False
+model+rules,5002,stress,normal,46.8,,,,,,False,False
+model+rules,5002,seizure,seizure,59.3,True,2.7,True,False,,,
+model+rules,5002,pause,cardiac,10.1,True,2.84,True,False,,,
+model+rules,5002,vt,cardiac,24.7,True,2.1,True,False,,,
+model+rules,5002,vf,cardiac,14.3,True,2.5,False,False,,,
+model+rules,5002,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5002,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5002,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5002,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5002,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5003,laugh,artefact,2.2,,,,,,False,False
+model+rules,5003,laugh,artefact,4.7,,,,,,False,False
+model+rules,5003,cough,artefact,3.3,,,,,,False,False
+model+rules,5003,bump,artefact,2.0,,,,,,False,False
+model+rules,5003,bump,artefact,2.0,,,,,,False,False
+model+rules,5003,belt_adjust,artefact,3.3,,,,,,False,False
+model+rules,5003,rough_road,artefact,22.9,,,,,,False,False
+model+rules,5003,stress,normal,45.4,,,,,,False,False
+model+rules,5003,seizure,seizure,44.3,True,2.0,True,False,,,
+model+rules,5003,pause,cardiac,12.1,True,2.83,True,False,,,
+model+rules,5003,vt,cardiac,20.1,True,2.0,True,False,,,
+model+rules,5003,vf,cardiac,11.8,True,2.2,True,False,,,
+model+rules,5003,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5003,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5003,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5003,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5003,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5004,laugh,artefact,3.1,,,,,,False,False
+model+rules,5004,laugh,artefact,3.3,,,,,,False,False
+model+rules,5004,cough,artefact,2.8,,,,,,False,False
+model+rules,5004,bump,artefact,2.0,,,,,,False,False
+model+rules,5004,bump,artefact,2.0,,,,,,False,False
+model+rules,5004,belt_adjust,artefact,2.4,,,,,,False,False
+model+rules,5004,rough_road,artefact,18.7,,,,,,False,False
+model+rules,5004,stress,normal,30.6,,,,,,False,False
+model+rules,5004,seizure,seizure,37.5,True,2.7,True,False,,,
+model+rules,5004,pause,cardiac,7.6,True,3.05,True,False,,,
+model+rules,5004,vt,cardiac,11.7,True,2.4,True,False,,,
+model+rules,5004,vf,cardiac,15.8,True,2.8,True,False,,,
+model+rules,5004,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5004,flatline,fault,4.0,True,0.9,,,False,,
+model+rules,5004,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5004,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5004,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5005,laugh,artefact,2.9,,,,,,False,False
+model+rules,5005,laugh,artefact,6.6,,,,,,False,False
+model+rules,5005,cough,artefact,3.1,,,,,,False,False
+model+rules,5005,bump,artefact,2.0,,,,,,False,False
+model+rules,5005,bump,artefact,2.0,,,,,,False,False
+model+rules,5005,belt_adjust,artefact,3.0,,,,,,False,False
+model+rules,5005,rough_road,artefact,12.4,,,,,,False,False
+model+rules,5005,stress,normal,32.4,,,,,,False,False
+model+rules,5005,seizure,seizure,56.8,True,2.0,True,False,,,
+model+rules,5005,pause,cardiac,6.4,True,2.82,True,False,,,
+model+rules,5005,vt,cardiac,23.6,True,2.4,True,False,,,
+model+rules,5005,vf,cardiac,23.8,True,2.3,True,False,,,
+model+rules,5005,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5005,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5005,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5005,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5005,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5006,laugh,artefact,2.6,,,,,,False,False
+model+rules,5006,laugh,artefact,4.9,,,,,,False,False
+model+rules,5006,cough,artefact,3.4,,,,,,False,False
+model+rules,5006,bump,artefact,2.0,,,,,,False,False
+model+rules,5006,bump,artefact,2.0,,,,,,False,False
+model+rules,5006,belt_adjust,artefact,2.6,,,,,,False,False
+model+rules,5006,rough_road,artefact,19.8,,,,,,False,False
+model+rules,5006,stress,normal,40.5,,,,,,False,False
+model+rules,5006,seizure,seizure,25.7,True,2.1,True,False,,,
+model+rules,5006,pause,cardiac,6.8,True,2.84,True,False,,,
+model+rules,5006,vt,cardiac,11.4,True,2.0,True,False,,,
+model+rules,5006,vf,cardiac,21.8,True,2.2,True,False,,,
+model+rules,5006,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5006,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5006,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5006,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5006,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5007,laugh,artefact,2.9,,,,,,False,False
+model+rules,5007,laugh,artefact,3.2,,,,,,False,False
+model+rules,5007,cough,artefact,2.1,,,,,,False,False
+model+rules,5007,bump,artefact,2.0,,,,,,False,False
+model+rules,5007,bump,artefact,2.0,,,,,,False,False
+model+rules,5007,belt_adjust,artefact,3.6,,,,,,False,False
+model+rules,5007,rough_road,artefact,27.7,,,,,,False,False
+model+rules,5007,stress,normal,44.0,,,,,,False,False
+model+rules,5007,seizure,seizure,57.1,True,2.1,True,False,,,
+model+rules,5007,pause,cardiac,7.8,True,3.04,True,False,,,
+model+rules,5007,vt,cardiac,23.5,True,2.2,True,False,,,
+model+rules,5007,vf,cardiac,18.7,True,2.9,True,False,,,
+model+rules,5007,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5007,flatline,fault,4.0,True,1.0,,,False,,
+model+rules,5007,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5007,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5007,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5008,laugh,artefact,3.2,,,,,,False,False
+model+rules,5008,laugh,artefact,3.0,,,,,,False,False
+model+rules,5008,cough,artefact,2.7,,,,,,False,True
+model+rules,5008,bump,artefact,2.0,,,,,,False,False
+model+rules,5008,bump,artefact,2.0,,,,,,False,False
+model+rules,5008,belt_adjust,artefact,3.7,,,,,,False,False
+model+rules,5008,rough_road,artefact,15.5,,,,,,False,False
+model+rules,5008,stress,normal,30.5,,,,,,False,False
+model+rules,5008,seizure,seizure,55.2,True,2.0,True,False,,,
+model+rules,5008,pause,cardiac,14.0,True,2.81,True,False,,,
+model+rules,5008,vt,cardiac,14.9,True,1.9,True,False,,,
+model+rules,5008,vf,cardiac,12.3,True,2.4,True,False,,,
+model+rules,5008,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5008,flatline,fault,4.0,True,1.0,,,False,,
+model+rules,5008,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5008,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5008,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5009,laugh,artefact,2.2,,,,,,False,False
+model+rules,5009,laugh,artefact,4.6,,,,,,False,False
+model+rules,5009,cough,artefact,2.2,,,,,,False,False
+model+rules,5009,bump,artefact,2.0,,,,,,False,False
+model+rules,5009,bump,artefact,2.0,,,,,,False,False
+model+rules,5009,belt_adjust,artefact,1.5,,,,,,False,False
+model+rules,5009,rough_road,artefact,27.1,,,,,,False,False
+model+rules,5009,stress,normal,45.9,,,,,,False,False
+model+rules,5009,seizure,seizure,40.4,True,2.7,True,False,,,
+model+rules,5009,pause,cardiac,6.2,True,2.85,True,False,,,
+model+rules,5009,vt,cardiac,15.4,True,2.2,False,False,,,
+model+rules,5009,vf,cardiac,23.9,True,2.6,True,False,,,
+model+rules,5009,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5009,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5009,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5009,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5009,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5010,laugh,artefact,1.7,,,,,,False,False
+model+rules,5010,laugh,artefact,6.6,,,,,,False,True
+model+rules,5010,cough,artefact,3.1,,,,,,False,False
+model+rules,5010,bump,artefact,2.0,,,,,,False,False
+model+rules,5010,bump,artefact,2.0,,,,,,False,False
+model+rules,5010,belt_adjust,artefact,3.4,,,,,,False,False
+model+rules,5010,rough_road,artefact,16.2,,,,,,False,False
+model+rules,5010,stress,normal,47.3,,,,,,False,False
+model+rules,5010,seizure,seizure,26.5,True,3.6,True,False,,,
+model+rules,5010,pause,cardiac,10.8,True,2.81,True,False,,,
+model+rules,5010,vt,cardiac,24.2,True,2.3,False,False,,,
+model+rules,5010,vf,cardiac,20.5,True,2.6,True,False,,,
+model+rules,5010,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5010,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5010,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5010,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5010,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5011,laugh,artefact,2.0,,,,,,False,False
+model+rules,5011,laugh,artefact,7.0,,,,,,False,False
+model+rules,5011,cough,artefact,2.5,,,,,,False,False
+model+rules,5011,bump,artefact,2.0,,,,,,False,False
+model+rules,5011,bump,artefact,2.0,,,,,,False,False
+model+rules,5011,belt_adjust,artefact,2.0,,,,,,False,False
+model+rules,5011,rough_road,artefact,22.2,,,,,,False,False
+model+rules,5011,stress,normal,33.5,,,,,,False,False
+model+rules,5011,seizure,seizure,59.9,True,2.1,True,False,,,
+model+rules,5011,pause,cardiac,11.0,True,2.82,True,False,,,
+model+rules,5011,vt,cardiac,26.9,True,3.1,True,False,,,
+model+rules,5011,vf,cardiac,16.6,True,3.3,True,False,,,
+model+rules,5011,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5011,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5011,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5011,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5011,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5012,laugh,artefact,2.6,,,,,,False,False
+model+rules,5012,laugh,artefact,4.7,,,,,,False,False
+model+rules,5012,cough,artefact,2.9,,,,,,False,False
+model+rules,5012,bump,artefact,2.0,,,,,,False,False
+model+rules,5012,bump,artefact,2.0,,,,,,False,False
+model+rules,5012,belt_adjust,artefact,2.9,,,,,,False,False
+model+rules,5012,rough_road,artefact,13.5,,,,,,False,False
+model+rules,5012,stress,normal,49.1,,,,,,False,False
+model+rules,5012,seizure,seizure,24.8,True,3.3,True,False,,,
+model+rules,5012,pause,cardiac,12.0,True,2.87,True,False,,,
+model+rules,5012,vt,cardiac,13.5,True,2.1,True,False,,,
+model+rules,5012,vf,cardiac,22.1,True,2.7,True,False,,,
+model+rules,5012,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5012,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5012,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5012,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5012,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5013,laugh,artefact,2.0,,,,,,False,False
+model+rules,5013,laugh,artefact,4.6,,,,,,False,True
+model+rules,5013,cough,artefact,2.3,,,,,,False,False
+model+rules,5013,bump,artefact,2.0,,,,,,False,False
+model+rules,5013,bump,artefact,2.0,,,,,,False,False
+model+rules,5013,belt_adjust,artefact,3.1,,,,,,False,False
+model+rules,5013,rough_road,artefact,13.7,,,,,,False,False
+model+rules,5013,stress,normal,45.3,,,,,,False,False
+model+rules,5013,seizure,seizure,32.0,True,2.2,True,False,,,
+model+rules,5013,pause,cardiac,7.0,True,2.81,True,False,,,
+model+rules,5013,vt,cardiac,28.2,True,2.8,True,False,,,
+model+rules,5013,vf,cardiac,15.7,True,2.5,True,False,,,
+model+rules,5013,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5013,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5013,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5013,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5013,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5014,laugh,artefact,2.9,,,,,,False,False
+model+rules,5014,laugh,artefact,5.8,,,,,,False,False
+model+rules,5014,cough,artefact,3.8,,,,,,False,False
+model+rules,5014,bump,artefact,2.0,,,,,,False,False
+model+rules,5014,bump,artefact,2.0,,,,,,False,False
+model+rules,5014,belt_adjust,artefact,2.9,,,,,,False,False
+model+rules,5014,rough_road,artefact,13.6,,,,,,False,False
+model+rules,5014,stress,normal,46.8,,,,,,False,False
+model+rules,5014,seizure,seizure,55.9,True,2.1,True,False,,,
+model+rules,5014,pause,cardiac,14.1,True,2.87,True,False,,,
+model+rules,5014,vt,cardiac,29.4,True,2.1,True,False,,,
+model+rules,5014,vf,cardiac,22.7,True,2.8,True,False,,,
+model+rules,5014,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5014,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5014,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5014,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5014,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5015,laugh,artefact,2.6,,,,,,False,False
+model+rules,5015,laugh,artefact,4.5,,,,,,False,False
+model+rules,5015,cough,artefact,3.6,,,,,,False,False
+model+rules,5015,bump,artefact,2.0,,,,,,False,False
+model+rules,5015,bump,artefact,2.0,,,,,,False,False
+model+rules,5015,belt_adjust,artefact,3.9,,,,,,False,False
+model+rules,5015,rough_road,artefact,20.3,,,,,,False,False
+model+rules,5015,stress,normal,42.3,,,,,,False,False
+model+rules,5015,seizure,seizure,31.4,True,2.4,True,False,,,
+model+rules,5015,pause,cardiac,7.4,True,2.84,True,False,,,
+model+rules,5015,vt,cardiac,17.5,True,2.5,True,False,,,
+model+rules,5015,vf,cardiac,14.8,True,2.1,True,False,,,
+model+rules,5015,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5015,flatline,fault,4.0,True,0.9,,,False,,
+model+rules,5015,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5015,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5015,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5016,laugh,artefact,3.2,,,,,,False,False
+model+rules,5016,laugh,artefact,5.2,,,,,,False,False
+model+rules,5016,cough,artefact,3.7,,,,,,False,False
+model+rules,5016,bump,artefact,2.0,,,,,,False,False
+model+rules,5016,bump,artefact,2.0,,,,,,False,False
+model+rules,5016,belt_adjust,artefact,3.7,,,,,,False,False
+model+rules,5016,rough_road,artefact,19.9,,,,,,False,False
+model+rules,5016,stress,normal,34.2,,,,,,False,False
+model+rules,5016,seizure,seizure,53.8,True,2.0,True,False,,,
+model+rules,5016,pause,cardiac,13.3,True,2.83,True,False,,,
+model+rules,5016,vt,cardiac,15.6,True,2.3,True,False,,,
+model+rules,5016,vf,cardiac,19.2,True,2.9,True,False,,,
+model+rules,5016,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5016,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5016,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5016,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5016,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5017,laugh,artefact,3.1,,,,,,False,False
+model+rules,5017,laugh,artefact,5.1,,,,,,False,False
+model+rules,5017,cough,artefact,3.2,,,,,,False,False
+model+rules,5017,bump,artefact,2.0,,,,,,False,False
+model+rules,5017,bump,artefact,2.0,,,,,,False,False
+model+rules,5017,belt_adjust,artefact,2.8,,,,,,False,False
+model+rules,5017,rough_road,artefact,11.7,,,,,,False,False
+model+rules,5017,stress,normal,43.6,,,,,,False,False
+model+rules,5017,seizure,seizure,40.4,True,2.2,True,False,,,
+model+rules,5017,pause,cardiac,7.0,True,3.06,True,False,,,
+model+rules,5017,vt,cardiac,20.6,True,2.1,False,False,,,
+model+rules,5017,vf,cardiac,12.6,True,2.5,False,False,,,
+model+rules,5017,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5017,flatline,fault,4.0,True,0.9,,,False,,
+model+rules,5017,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5017,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5017,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5018,laugh,artefact,2.4,,,,,,False,False
+model+rules,5018,laugh,artefact,3.8,,,,,,False,False
+model+rules,5018,cough,artefact,2.4,,,,,,False,False
+model+rules,5018,bump,artefact,2.0,,,,,,False,False
+model+rules,5018,bump,artefact,2.0,,,,,,False,False
+model+rules,5018,belt_adjust,artefact,2.2,,,,,,False,False
+model+rules,5018,rough_road,artefact,29.6,,,,,,False,False
+model+rules,5018,stress,normal,32.2,,,,,,False,False
+model+rules,5018,seizure,seizure,57.3,True,2.0,True,False,,,
+model+rules,5018,pause,cardiac,7.5,True,2.86,True,False,,,
+model+rules,5018,vt,cardiac,13.6,True,2.2,True,False,,,
+model+rules,5018,vf,cardiac,16.7,True,2.5,True,False,,,
+model+rules,5018,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5018,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5018,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5018,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5018,imu_error,fault,4.0,True,0.1,,,False,,
+model+rules,5019,laugh,artefact,3.0,,,,,,False,False
+model+rules,5019,laugh,artefact,3.5,,,,,,False,False
+model+rules,5019,cough,artefact,2.9,,,,,,False,False
+model+rules,5019,bump,artefact,2.0,,,,,,False,False
+model+rules,5019,bump,artefact,2.0,,,,,,False,False
+model+rules,5019,belt_adjust,artefact,2.5,,,,,,False,False
+model+rules,5019,rough_road,artefact,28.0,,,,,,False,False
+model+rules,5019,stress,normal,45.0,,,,,,False,False
+model+rules,5019,seizure,seizure,45.8,True,2.8,True,False,,,
+model+rules,5019,pause,cardiac,8.3,True,2.85,True,False,,,
+model+rules,5019,vt,cardiac,26.9,True,2.2,True,False,,,
+model+rules,5019,vf,cardiac,18.9,True,2.5,True,False,,,
+model+rules,5019,leads_off,fault,5.0,True,0.3,,,False,,
+model+rules,5019,flatline,fault,4.0,True,0.3,,,False,,
+model+rules,5019,packet_loss,fault,1.5,True,0.6,,,False,,
+model+rules,5019,saturation,fault,3.0,True,0.3,,,False,,
+model+rules,5019,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5000,laugh,artefact,1.6,,,,,,False,False
+rules only,5000,laugh,artefact,3.7,,,,,,True,True
+rules only,5000,cough,artefact,3.0,,,,,,True,True
+rules only,5000,bump,artefact,2.0,,,,,,False,False
+rules only,5000,bump,artefact,2.0,,,,,,False,False
+rules only,5000,belt_adjust,artefact,3.3,,,,,,False,False
+rules only,5000,rough_road,artefact,11.7,,,,,,False,False
+rules only,5000,stress,normal,37.4,,,,,,False,False
+rules only,5000,seizure,seizure,47.8,True,2.8,True,False,,,
+rules only,5000,pause,cardiac,13.0,True,3.03,True,False,,,
+rules only,5000,vt,cardiac,10.1,True,5.4,False,False,,,
+rules only,5000,vf,cardiac,17.3,True,14.8,False,False,,,
+rules only,5000,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5000,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5000,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5000,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5000,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5001,laugh,artefact,3.0,,,,,,False,False
+rules only,5001,laugh,artefact,6.1,,,,,,True,True
+rules only,5001,cough,artefact,3.2,,,,,,True,True
+rules only,5001,bump,artefact,2.0,,,,,,False,False
+rules only,5001,bump,artefact,2.0,,,,,,False,False
+rules only,5001,belt_adjust,artefact,3.4,,,,,,False,False
+rules only,5001,rough_road,artefact,16.1,,,,,,False,False
+rules only,5001,stress,normal,32.5,,,,,,False,False
+rules only,5001,seizure,seizure,53.4,True,2.7,True,False,,,
+rules only,5001,pause,cardiac,11.0,True,3.05,True,False,,,
+rules only,5001,vt,cardiac,19.2,True,4.2,False,False,,,
+rules only,5001,vf,cardiac,17.4,False,,False,False,,,
+rules only,5001,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5001,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5001,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5001,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5001,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5002,laugh,artefact,1.9,,,,,,False,True
+rules only,5002,laugh,artefact,4.2,,,,,,False,False
+rules only,5002,cough,artefact,2.6,,,,,,True,True
+rules only,5002,bump,artefact,2.0,,,,,,False,False
+rules only,5002,bump,artefact,2.0,,,,,,False,False
+rules only,5002,belt_adjust,artefact,2.4,,,,,,False,False
+rules only,5002,rough_road,artefact,17.4,,,,,,False,False
+rules only,5002,stress,normal,46.8,,,,,,False,False
+rules only,5002,seizure,seizure,59.3,True,6.1,True,False,,,
+rules only,5002,pause,cardiac,10.1,True,3.04,True,False,,,
+rules only,5002,vt,cardiac,24.7,True,4.3,True,False,,,
+rules only,5002,vf,cardiac,14.3,False,,False,False,,,
+rules only,5002,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5002,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5002,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5002,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5002,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5003,laugh,artefact,2.2,,,,,,True,True
+rules only,5003,laugh,artefact,4.7,,,,,,False,False
+rules only,5003,cough,artefact,3.3,,,,,,True,True
+rules only,5003,bump,artefact,2.0,,,,,,False,False
+rules only,5003,bump,artefact,2.0,,,,,,False,False
+rules only,5003,belt_adjust,artefact,3.3,,,,,,False,False
+rules only,5003,rough_road,artefact,22.9,,,,,,False,False
+rules only,5003,stress,normal,45.4,,,,,,False,False
+rules only,5003,seizure,seizure,44.3,True,2.5,True,False,,,
+rules only,5003,pause,cardiac,12.1,True,3.03,True,False,,,
+rules only,5003,vt,cardiac,20.1,True,5.2,True,False,,,
+rules only,5003,vf,cardiac,11.8,True,4.8,False,False,,,
+rules only,5003,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5003,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5003,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5003,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5003,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5004,laugh,artefact,3.1,,,,,,False,False
+rules only,5004,laugh,artefact,3.3,,,,,,False,False
+rules only,5004,cough,artefact,2.8,,,,,,True,True
+rules only,5004,bump,artefact,2.0,,,,,,False,False
+rules only,5004,bump,artefact,2.0,,,,,,False,False
+rules only,5004,belt_adjust,artefact,2.4,,,,,,False,False
+rules only,5004,rough_road,artefact,18.7,,,,,,False,False
+rules only,5004,stress,normal,30.6,,,,,,False,False
+rules only,5004,seizure,seizure,37.5,True,4.1,True,False,,,
+rules only,5004,pause,cardiac,7.6,True,3.05,True,False,,,
+rules only,5004,vt,cardiac,11.7,True,4.9,True,False,,,
+rules only,5004,vf,cardiac,15.8,True,8.2,False,False,,,
+rules only,5004,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5004,flatline,fault,4.0,True,0.9,,,False,,
+rules only,5004,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5004,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5004,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5005,laugh,artefact,2.9,,,,,,False,False
+rules only,5005,laugh,artefact,6.6,,,,,,False,False
+rules only,5005,cough,artefact,3.1,,,,,,False,True
+rules only,5005,bump,artefact,2.0,,,,,,False,False
+rules only,5005,bump,artefact,2.0,,,,,,False,False
+rules only,5005,belt_adjust,artefact,3.0,,,,,,False,False
+rules only,5005,rough_road,artefact,12.4,,,,,,False,False
+rules only,5005,stress,normal,32.4,,,,,,False,False
+rules only,5005,seizure,seizure,56.8,True,2.9,True,False,,,
+rules only,5005,pause,cardiac,6.4,True,3.02,True,False,,,
+rules only,5005,vt,cardiac,23.6,True,4.9,True,False,,,
+rules only,5005,vf,cardiac,23.8,True,5.0,False,False,,,
+rules only,5005,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5005,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5005,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5005,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5005,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5006,laugh,artefact,2.6,,,,,,False,False
+rules only,5006,laugh,artefact,4.9,,,,,,False,True
+rules only,5006,cough,artefact,3.4,,,,,,False,False
+rules only,5006,bump,artefact,2.0,,,,,,False,False
+rules only,5006,bump,artefact,2.0,,,,,,False,False
+rules only,5006,belt_adjust,artefact,2.6,,,,,,False,False
+rules only,5006,rough_road,artefact,19.8,,,,,,False,False
+rules only,5006,stress,normal,40.5,,,,,,False,False
+rules only,5006,seizure,seizure,25.7,True,3.2,True,False,,,
+rules only,5006,pause,cardiac,6.8,True,3.04,True,False,,,
+rules only,5006,vt,cardiac,11.4,True,4.8,True,False,,,
+rules only,5006,vf,cardiac,21.8,False,,False,False,,,
+rules only,5006,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5006,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5006,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5006,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5006,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5007,laugh,artefact,2.9,,,,,,False,False
+rules only,5007,laugh,artefact,3.2,,,,,,False,False
+rules only,5007,cough,artefact,2.1,,,,,,False,False
+rules only,5007,bump,artefact,2.0,,,,,,False,False
+rules only,5007,bump,artefact,2.0,,,,,,False,False
+rules only,5007,belt_adjust,artefact,3.6,,,,,,False,False
+rules only,5007,rough_road,artefact,27.7,,,,,,False,False
+rules only,5007,stress,normal,44.0,,,,,,False,False
+rules only,5007,seizure,seizure,57.1,True,3.3,True,False,,,
+rules only,5007,pause,cardiac,7.8,True,3.34,True,False,,,
+rules only,5007,vt,cardiac,23.5,True,4.9,True,False,,,
+rules only,5007,vf,cardiac,18.7,True,10.9,False,False,,,
+rules only,5007,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5007,flatline,fault,4.0,True,1.0,,,False,,
+rules only,5007,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5007,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5007,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5008,laugh,artefact,3.2,,,,,,True,True
+rules only,5008,laugh,artefact,3.0,,,,,,False,False
+rules only,5008,cough,artefact,2.7,,,,,,True,True
+rules only,5008,bump,artefact,2.0,,,,,,False,False
+rules only,5008,bump,artefact,2.0,,,,,,False,False
+rules only,5008,belt_adjust,artefact,3.7,,,,,,False,False
+rules only,5008,rough_road,artefact,15.5,,,,,,False,False
+rules only,5008,stress,normal,30.5,,,,,,False,False
+rules only,5008,seizure,seizure,55.2,True,2.8,True,False,,,
+rules only,5008,pause,cardiac,14.0,True,3.01,True,False,,,
+rules only,5008,vt,cardiac,14.9,True,3.9,False,False,,,
+rules only,5008,vf,cardiac,12.3,False,,False,False,,,
+rules only,5008,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5008,flatline,fault,4.0,True,1.0,,,False,,
+rules only,5008,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5008,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5008,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5009,laugh,artefact,2.2,,,,,,False,False
+rules only,5009,laugh,artefact,4.6,,,,,,True,True
+rules only,5009,cough,artefact,2.2,,,,,,True,True
+rules only,5009,bump,artefact,2.0,,,,,,False,False
+rules only,5009,bump,artefact,2.0,,,,,,False,False
+rules only,5009,belt_adjust,artefact,1.5,,,,,,False,False
+rules only,5009,rough_road,artefact,27.1,,,,,,False,False
+rules only,5009,stress,normal,45.9,,,,,,False,False
+rules only,5009,seizure,seizure,40.4,True,4.0,True,False,,,
+rules only,5009,pause,cardiac,6.2,True,3.05,True,False,,,
+rules only,5009,vt,cardiac,15.4,True,4.2,False,False,,,
+rules only,5009,vf,cardiac,23.9,True,19.8,False,False,,,
+rules only,5009,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5009,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5009,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5009,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5009,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5010,laugh,artefact,1.7,,,,,,False,False
+rules only,5010,laugh,artefact,6.6,,,,,,False,False
+rules only,5010,cough,artefact,3.1,,,,,,True,True
+rules only,5010,bump,artefact,2.0,,,,,,False,False
+rules only,5010,bump,artefact,2.0,,,,,,True,True
+rules only,5010,belt_adjust,artefact,3.4,,,,,,False,True
+rules only,5010,rough_road,artefact,16.2,,,,,,False,False
+rules only,5010,stress,normal,47.3,,,,,,False,False
+rules only,5010,seizure,seizure,26.5,True,11.2,False,False,,,
+rules only,5010,pause,cardiac,10.8,True,3.01,True,False,,,
+rules only,5010,vt,cardiac,24.2,True,5.1,False,False,,,
+rules only,5010,vf,cardiac,20.5,True,5.3,True,False,,,
+rules only,5010,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5010,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5010,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5010,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5010,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5011,laugh,artefact,2.0,,,,,,False,False
+rules only,5011,laugh,artefact,7.0,,,,,,False,True
+rules only,5011,cough,artefact,2.5,,,,,,True,True
+rules only,5011,bump,artefact,2.0,,,,,,False,False
+rules only,5011,bump,artefact,2.0,,,,,,False,False
+rules only,5011,belt_adjust,artefact,2.0,,,,,,False,False
+rules only,5011,rough_road,artefact,22.2,,,,,,False,False
+rules only,5011,stress,normal,33.5,,,,,,False,False
+rules only,5011,seizure,seizure,59.9,True,3.1,True,False,,,
+rules only,5011,pause,cardiac,11.0,True,3.02,True,False,,,
+rules only,5011,vt,cardiac,26.9,True,4.4,True,False,,,
+rules only,5011,vf,cardiac,16.6,True,10.7,False,False,,,
+rules only,5011,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5011,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5011,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5011,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5011,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5012,laugh,artefact,2.6,,,,,,False,False
+rules only,5012,laugh,artefact,4.7,,,,,,False,False
+rules only,5012,cough,artefact,2.9,,,,,,True,True
+rules only,5012,bump,artefact,2.0,,,,,,False,False
+rules only,5012,bump,artefact,2.0,,,,,,False,False
+rules only,5012,belt_adjust,artefact,2.9,,,,,,False,False
+rules only,5012,rough_road,artefact,13.5,,,,,,False,False
+rules only,5012,stress,normal,49.1,,,,,,False,False
+rules only,5012,seizure,seizure,24.8,True,2.4,False,False,,,
+rules only,5012,pause,cardiac,12.0,True,3.07,True,False,,,
+rules only,5012,vt,cardiac,13.5,True,12.3,False,False,,,
+rules only,5012,vf,cardiac,22.1,True,7.7,False,False,,,
+rules only,5012,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5012,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5012,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5012,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5012,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5013,laugh,artefact,2.0,,,,,,False,False
+rules only,5013,laugh,artefact,4.6,,,,,,False,False
+rules only,5013,cough,artefact,2.3,,,,,,True,True
+rules only,5013,bump,artefact,2.0,,,,,,False,False
+rules only,5013,bump,artefact,2.0,,,,,,False,False
+rules only,5013,belt_adjust,artefact,3.1,,,,,,False,False
+rules only,5013,rough_road,artefact,13.7,,,,,,False,False
+rules only,5013,stress,normal,45.3,,,,,,False,False
+rules only,5013,seizure,seizure,32.0,True,3.6,True,False,,,
+rules only,5013,pause,cardiac,7.0,True,3.11,True,False,,,
+rules only,5013,vt,cardiac,28.2,True,5.5,False,False,,,
+rules only,5013,vf,cardiac,15.7,False,,False,False,,,
+rules only,5013,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5013,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5013,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5013,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5013,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5014,laugh,artefact,2.9,,,,,,False,False
+rules only,5014,laugh,artefact,5.8,,,,,,False,False
+rules only,5014,cough,artefact,3.8,,,,,,True,True
+rules only,5014,bump,artefact,2.0,,,,,,False,False
+rules only,5014,bump,artefact,2.0,,,,,,False,False
+rules only,5014,belt_adjust,artefact,2.9,,,,,,False,False
+rules only,5014,rough_road,artefact,13.6,,,,,,False,False
+rules only,5014,stress,normal,46.8,,,,,,False,False
+rules only,5014,seizure,seizure,55.9,True,2.9,True,False,,,
+rules only,5014,pause,cardiac,14.1,True,3.07,True,False,,,
+rules only,5014,vt,cardiac,29.4,True,4.4,True,False,,,
+rules only,5014,vf,cardiac,22.7,True,11.6,True,False,,,
+rules only,5014,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5014,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5014,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5014,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5014,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5015,laugh,artefact,2.6,,,,,,False,False
+rules only,5015,laugh,artefact,4.5,,,,,,False,False
+rules only,5015,cough,artefact,3.6,,,,,,True,True
+rules only,5015,bump,artefact,2.0,,,,,,False,False
+rules only,5015,bump,artefact,2.0,,,,,,False,False
+rules only,5015,belt_adjust,artefact,3.9,,,,,,False,False
+rules only,5015,rough_road,artefact,20.3,,,,,,False,False
+rules only,5015,stress,normal,42.3,,,,,,False,False
+rules only,5015,seizure,seizure,31.4,True,3.7,True,False,,,
+rules only,5015,pause,cardiac,7.4,True,3.04,True,False,,,
+rules only,5015,vt,cardiac,17.5,True,5.7,True,False,,,
+rules only,5015,vf,cardiac,14.8,True,9.0,False,False,,,
+rules only,5015,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5015,flatline,fault,4.0,True,0.9,,,False,,
+rules only,5015,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5015,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5015,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5016,laugh,artefact,3.2,,,,,,False,False
+rules only,5016,laugh,artefact,5.2,,,,,,True,True
+rules only,5016,cough,artefact,3.7,,,,,,True,True
+rules only,5016,bump,artefact,2.0,,,,,,False,False
+rules only,5016,bump,artefact,2.0,,,,,,False,False
+rules only,5016,belt_adjust,artefact,3.7,,,,,,False,False
+rules only,5016,rough_road,artefact,19.9,,,,,,False,False
+rules only,5016,stress,normal,34.2,,,,,,False,False
+rules only,5016,seizure,seizure,53.8,True,4.7,True,False,,,
+rules only,5016,pause,cardiac,13.3,True,3.03,True,False,,,
+rules only,5016,vt,cardiac,15.6,True,5.0,False,False,,,
+rules only,5016,vf,cardiac,19.2,True,18.6,False,False,,,
+rules only,5016,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5016,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5016,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5016,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5016,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5017,laugh,artefact,3.1,,,,,,False,False
+rules only,5017,laugh,artefact,5.1,,,,,,False,False
+rules only,5017,cough,artefact,3.2,,,,,,True,True
+rules only,5017,bump,artefact,2.0,,,,,,False,False
+rules only,5017,bump,artefact,2.0,,,,,,False,False
+rules only,5017,belt_adjust,artefact,2.8,,,,,,False,False
+rules only,5017,rough_road,artefact,11.7,,,,,,False,False
+rules only,5017,stress,normal,43.6,,,,,,False,False
+rules only,5017,seizure,seizure,40.4,True,4.3,True,False,,,
+rules only,5017,pause,cardiac,7.0,True,3.06,True,False,,,
+rules only,5017,vt,cardiac,20.6,True,4.8,False,False,,,
+rules only,5017,vf,cardiac,12.6,True,5.5,False,False,,,
+rules only,5017,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5017,flatline,fault,4.0,True,0.9,,,False,,
+rules only,5017,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5017,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5017,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5018,laugh,artefact,2.4,,,,,,False,True
+rules only,5018,laugh,artefact,3.8,,,,,,False,False
+rules only,5018,cough,artefact,2.4,,,,,,True,True
+rules only,5018,bump,artefact,2.0,,,,,,False,False
+rules only,5018,bump,artefact,2.0,,,,,,False,False
+rules only,5018,belt_adjust,artefact,2.2,,,,,,False,False
+rules only,5018,rough_road,artefact,29.6,,,,,,False,False
+rules only,5018,stress,normal,32.2,,,,,,False,False
+rules only,5018,seizure,seizure,57.3,True,6.6,True,False,,,
+rules only,5018,pause,cardiac,7.5,True,3.06,True,False,,,
+rules only,5018,vt,cardiac,13.6,True,4.0,True,False,,,
+rules only,5018,vf,cardiac,16.7,True,16.0,False,False,,,
+rules only,5018,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5018,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5018,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5018,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5018,imu_error,fault,4.0,True,0.1,,,False,,
+rules only,5019,laugh,artefact,3.0,,,,,,True,True
+rules only,5019,laugh,artefact,3.5,,,,,,True,True
+rules only,5019,cough,artefact,2.9,,,,,,True,True
+rules only,5019,bump,artefact,2.0,,,,,,False,False
+rules only,5019,bump,artefact,2.0,,,,,,False,False
+rules only,5019,belt_adjust,artefact,2.5,,,,,,False,False
+rules only,5019,rough_road,artefact,28.0,,,,,,False,False
+rules only,5019,stress,normal,45.0,,,,,,False,False
+rules only,5019,seizure,seizure,45.8,True,4.4,True,False,,,
+rules only,5019,pause,cardiac,8.3,True,3.05,True,False,,,
+rules only,5019,vt,cardiac,26.9,True,4.2,False,False,,,
+rules only,5019,vf,cardiac,18.9,True,12.8,False,False,,,
+rules only,5019,leads_off,fault,5.0,True,0.3,,,False,,
+rules only,5019,flatline,fault,4.0,True,0.3,,,False,,
+rules only,5019,packet_loss,fault,1.5,True,0.6,,,False,,
+rules only,5019,saturation,fault,3.0,True,0.3,,,False,,
+rules only,5019,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5000,laugh,artefact,1.6,,,,,,False,False
+model only,5000,laugh,artefact,3.7,,,,,,False,False
+model only,5000,cough,artefact,3.0,,,,,,False,False
+model only,5000,bump,artefact,2.0,,,,,,False,False
+model only,5000,bump,artefact,2.0,,,,,,False,False
+model only,5000,belt_adjust,artefact,3.3,,,,,,False,False
+model only,5000,rough_road,artefact,11.7,,,,,,False,False
+model only,5000,stress,normal,37.4,,,,,,False,False
+model only,5000,seizure,seizure,47.8,True,2.1,True,False,,,
+model only,5000,pause,cardiac,13.0,True,2.73,False,False,,,
+model only,5000,vt,cardiac,10.1,True,2.8,False,False,,,
+model only,5000,vf,cardiac,17.3,True,2.2,False,False,,,
+model only,5000,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5000,flatline,fault,4.0,True,0.3,,,False,,
+model only,5000,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5000,saturation,fault,3.0,True,0.3,,,False,,
+model only,5000,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5001,laugh,artefact,3.0,,,,,,False,False
+model only,5001,laugh,artefact,6.1,,,,,,False,False
+model only,5001,cough,artefact,3.2,,,,,,False,False
+model only,5001,bump,artefact,2.0,,,,,,False,False
+model only,5001,bump,artefact,2.0,,,,,,False,False
+model only,5001,belt_adjust,artefact,3.4,,,,,,False,False
+model only,5001,rough_road,artefact,16.1,,,,,,False,False
+model only,5001,stress,normal,32.5,,,,,,False,False
+model only,5001,seizure,seizure,53.4,True,2.0,True,False,,,
+model only,5001,pause,cardiac,11.0,True,2.75,False,False,,,
+model only,5001,vt,cardiac,19.2,True,2.1,False,False,,,
+model only,5001,vf,cardiac,17.4,True,2.0,False,False,,,
+model only,5001,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5001,flatline,fault,4.0,True,0.3,,,False,,
+model only,5001,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5001,saturation,fault,3.0,True,0.3,,,False,,
+model only,5001,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5002,laugh,artefact,1.9,,,,,,False,False
+model only,5002,laugh,artefact,4.2,,,,,,False,False
+model only,5002,cough,artefact,2.6,,,,,,False,False
+model only,5002,bump,artefact,2.0,,,,,,False,False
+model only,5002,bump,artefact,2.0,,,,,,False,False
+model only,5002,belt_adjust,artefact,2.4,,,,,,False,False
+model only,5002,rough_road,artefact,17.4,,,,,,False,False
+model only,5002,stress,normal,46.8,,,,,,False,False
+model only,5002,seizure,seizure,59.3,True,2.0,True,False,,,
+model only,5002,pause,cardiac,10.1,True,2.74,False,False,,,
+model only,5002,vt,cardiac,24.7,True,2.0,False,False,,,
+model only,5002,vf,cardiac,14.3,True,2.4,False,False,,,
+model only,5002,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5002,flatline,fault,4.0,True,0.3,,,False,,
+model only,5002,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5002,saturation,fault,3.0,True,0.3,,,False,,
+model only,5002,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5003,laugh,artefact,2.2,,,,,,False,False
+model only,5003,laugh,artefact,4.7,,,,,,False,True
+model only,5003,cough,artefact,3.3,,,,,,False,False
+model only,5003,bump,artefact,2.0,,,,,,False,False
+model only,5003,bump,artefact,2.0,,,,,,False,False
+model only,5003,belt_adjust,artefact,3.3,,,,,,False,False
+model only,5003,rough_road,artefact,22.9,,,,,,False,False
+model only,5003,stress,normal,45.4,,,,,,False,False
+model only,5003,seizure,seizure,44.3,True,2.0,True,False,,,
+model only,5003,pause,cardiac,12.1,True,2.73,False,False,,,
+model only,5003,vt,cardiac,20.1,True,1.9,False,False,,,
+model only,5003,vf,cardiac,11.8,True,2.1,False,False,,,
+model only,5003,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5003,flatline,fault,4.0,True,0.3,,,False,,
+model only,5003,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5003,saturation,fault,3.0,True,0.3,,,False,,
+model only,5003,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5004,laugh,artefact,3.1,,,,,,False,False
+model only,5004,laugh,artefact,3.3,,,,,,False,False
+model only,5004,cough,artefact,2.8,,,,,,False,False
+model only,5004,bump,artefact,2.0,,,,,,False,False
+model only,5004,bump,artefact,2.0,,,,,,False,False
+model only,5004,belt_adjust,artefact,2.4,,,,,,False,False
+model only,5004,rough_road,artefact,18.7,,,,,,False,False
+model only,5004,stress,normal,30.6,,,,,,False,False
+model only,5004,seizure,seizure,37.5,True,2.4,True,False,,,
+model only,5004,pause,cardiac,7.6,True,2.85,False,False,,,
+model only,5004,vt,cardiac,11.7,True,2.3,False,False,,,
+model only,5004,vf,cardiac,15.8,True,2.7,False,False,,,
+model only,5004,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5004,flatline,fault,4.0,True,0.9,,,False,,
+model only,5004,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5004,saturation,fault,3.0,True,0.3,,,False,,
+model only,5004,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5005,laugh,artefact,2.9,,,,,,False,False
+model only,5005,laugh,artefact,6.6,,,,,,False,False
+model only,5005,cough,artefact,3.1,,,,,,False,False
+model only,5005,bump,artefact,2.0,,,,,,False,False
+model only,5005,bump,artefact,2.0,,,,,,False,False
+model only,5005,belt_adjust,artefact,3.0,,,,,,False,False
+model only,5005,rough_road,artefact,12.4,,,,,,False,False
+model only,5005,stress,normal,32.4,,,,,,False,False
+model only,5005,seizure,seizure,56.8,True,2.0,True,False,,,
+model only,5005,pause,cardiac,6.4,True,2.72,False,False,,,
+model only,5005,vt,cardiac,23.6,True,2.3,False,False,,,
+model only,5005,vf,cardiac,23.8,True,2.2,False,False,,,
+model only,5005,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5005,flatline,fault,4.0,True,0.3,,,False,,
+model only,5005,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5005,saturation,fault,3.0,True,0.3,,,False,,
+model only,5005,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5006,laugh,artefact,2.6,,,,,,False,False
+model only,5006,laugh,artefact,4.9,,,,,,False,False
+model only,5006,cough,artefact,3.4,,,,,,False,False
+model only,5006,bump,artefact,2.0,,,,,,False,False
+model only,5006,bump,artefact,2.0,,,,,,False,False
+model only,5006,belt_adjust,artefact,2.6,,,,,,False,False
+model only,5006,rough_road,artefact,19.8,,,,,,False,False
+model only,5006,stress,normal,40.5,,,,,,False,False
+model only,5006,seizure,seizure,25.7,True,2.0,True,False,,,
+model only,5006,pause,cardiac,6.8,True,2.74,False,False,,,
+model only,5006,vt,cardiac,11.4,True,1.9,False,False,,,
+model only,5006,vf,cardiac,21.8,True,2.1,False,False,,,
+model only,5006,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5006,flatline,fault,4.0,True,0.3,,,False,,
+model only,5006,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5006,saturation,fault,3.0,True,0.3,,,False,,
+model only,5006,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5007,laugh,artefact,2.9,,,,,,False,False
+model only,5007,laugh,artefact,3.2,,,,,,False,False
+model only,5007,cough,artefact,2.1,,,,,,False,False
+model only,5007,bump,artefact,2.0,,,,,,False,False
+model only,5007,bump,artefact,2.0,,,,,,False,False
+model only,5007,belt_adjust,artefact,3.6,,,,,,False,False
+model only,5007,rough_road,artefact,27.7,,,,,,False,False
+model only,5007,stress,normal,44.0,,,,,,False,False
+model only,5007,seizure,seizure,57.1,True,2.1,True,False,,,
+model only,5007,pause,cardiac,7.8,True,3.04,False,False,,,
+model only,5007,vt,cardiac,23.5,True,2.1,False,False,,,
+model only,5007,vf,cardiac,18.7,True,2.8,False,False,,,
+model only,5007,leads_off,fault,5.0,True,0.3,,,True,,
+model only,5007,flatline,fault,4.0,True,1.0,,,False,,
+model only,5007,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5007,saturation,fault,3.0,True,0.3,,,False,,
+model only,5007,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5008,laugh,artefact,3.2,,,,,,False,False
+model only,5008,laugh,artefact,3.0,,,,,,False,True
+model only,5008,cough,artefact,2.7,,,,,,False,True
+model only,5008,bump,artefact,2.0,,,,,,False,False
+model only,5008,bump,artefact,2.0,,,,,,False,False
+model only,5008,belt_adjust,artefact,3.7,,,,,,False,False
+model only,5008,rough_road,artefact,15.5,,,,,,False,False
+model only,5008,stress,normal,30.5,,,,,,False,False
+model only,5008,seizure,seizure,55.2,True,2.0,True,False,,,
+model only,5008,pause,cardiac,14.0,True,2.71,False,False,,,
+model only,5008,vt,cardiac,14.9,True,1.8,False,False,,,
+model only,5008,vf,cardiac,12.3,True,2.4,False,False,,,
+model only,5008,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5008,flatline,fault,4.0,True,1.0,,,False,,
+model only,5008,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5008,saturation,fault,3.0,True,0.3,,,False,,
+model only,5008,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5009,laugh,artefact,2.2,,,,,,False,False
+model only,5009,laugh,artefact,4.6,,,,,,False,False
+model only,5009,cough,artefact,2.2,,,,,,False,False
+model only,5009,bump,artefact,2.0,,,,,,False,False
+model only,5009,bump,artefact,2.0,,,,,,False,False
+model only,5009,belt_adjust,artefact,1.5,,,,,,False,False
+model only,5009,rough_road,artefact,27.1,,,,,,False,False
+model only,5009,stress,normal,45.9,,,,,,False,False
+model only,5009,seizure,seizure,40.4,True,1.9,True,False,,,
+model only,5009,pause,cardiac,6.2,True,2.75,False,False,,,
+model only,5009,vt,cardiac,15.4,True,2.1,False,False,,,
+model only,5009,vf,cardiac,23.9,True,2.5,False,False,,,
+model only,5009,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5009,flatline,fault,4.0,True,0.3,,,False,,
+model only,5009,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5009,saturation,fault,3.0,True,0.3,,,False,,
+model only,5009,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5010,laugh,artefact,1.7,,,,,,False,False
+model only,5010,laugh,artefact,6.6,,,,,,False,True
+model only,5010,cough,artefact,3.1,,,,,,False,False
+model only,5010,bump,artefact,2.0,,,,,,False,False
+model only,5010,bump,artefact,2.0,,,,,,False,False
+model only,5010,belt_adjust,artefact,3.4,,,,,,False,False
+model only,5010,rough_road,artefact,16.2,,,,,,False,False
+model only,5010,stress,normal,47.3,,,,,,False,False
+model only,5010,seizure,seizure,26.5,True,3.6,True,False,,,
+model only,5010,pause,cardiac,10.8,True,2.71,False,False,,,
+model only,5010,vt,cardiac,24.2,True,2.2,False,False,,,
+model only,5010,vf,cardiac,20.5,True,2.6,False,False,,,
+model only,5010,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5010,flatline,fault,4.0,True,0.3,,,False,,
+model only,5010,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5010,saturation,fault,3.0,True,0.3,,,False,,
+model only,5010,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5011,laugh,artefact,2.0,,,,,,False,False
+model only,5011,laugh,artefact,7.0,,,,,,False,False
+model only,5011,cough,artefact,2.5,,,,,,False,False
+model only,5011,bump,artefact,2.0,,,,,,False,False
+model only,5011,bump,artefact,2.0,,,,,,False,False
+model only,5011,belt_adjust,artefact,2.0,,,,,,False,False
+model only,5011,rough_road,artefact,22.2,,,,,,False,False
+model only,5011,stress,normal,33.5,,,,,,False,False
+model only,5011,seizure,seizure,59.9,True,2.0,True,False,,,
+model only,5011,pause,cardiac,11.0,True,2.72,False,False,,,
+model only,5011,vt,cardiac,26.9,True,3.1,False,False,,,
+model only,5011,vf,cardiac,16.6,True,3.1,False,False,,,
+model only,5011,leads_off,fault,5.0,True,0.3,,,True,,
+model only,5011,flatline,fault,4.0,True,0.3,,,False,,
+model only,5011,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5011,saturation,fault,3.0,True,0.3,,,False,,
+model only,5011,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5012,laugh,artefact,2.6,,,,,,False,False
+model only,5012,laugh,artefact,4.7,,,,,,False,False
+model only,5012,cough,artefact,2.9,,,,,,False,False
+model only,5012,bump,artefact,2.0,,,,,,False,False
+model only,5012,bump,artefact,2.0,,,,,,False,False
+model only,5012,belt_adjust,artefact,2.9,,,,,,False,False
+model only,5012,rough_road,artefact,13.5,,,,,,False,False
+model only,5012,stress,normal,49.1,,,,,,False,False
+model only,5012,seizure,seizure,24.8,True,3.3,True,False,,,
+model only,5012,pause,cardiac,12.0,True,2.77,False,False,,,
+model only,5012,vt,cardiac,13.5,True,2.1,False,False,,,
+model only,5012,vf,cardiac,22.1,True,2.6,False,False,,,
+model only,5012,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5012,flatline,fault,4.0,True,0.3,,,False,,
+model only,5012,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5012,saturation,fault,3.0,True,0.3,,,False,,
+model only,5012,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5013,laugh,artefact,2.0,,,,,,False,False
+model only,5013,laugh,artefact,4.6,,,,,,False,True
+model only,5013,cough,artefact,2.3,,,,,,False,False
+model only,5013,bump,artefact,2.0,,,,,,False,False
+model only,5013,bump,artefact,2.0,,,,,,False,False
+model only,5013,belt_adjust,artefact,3.1,,,,,,False,False
+model only,5013,rough_road,artefact,13.7,,,,,,False,False
+model only,5013,stress,normal,45.3,,,,,,False,False
+model only,5013,seizure,seizure,32.0,True,2.2,True,False,,,
+model only,5013,pause,cardiac,7.0,True,2.71,False,False,,,
+model only,5013,vt,cardiac,28.2,True,2.7,False,False,,,
+model only,5013,vf,cardiac,15.7,True,2.3,False,False,,,
+model only,5013,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5013,flatline,fault,4.0,True,0.3,,,False,,
+model only,5013,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5013,saturation,fault,3.0,True,0.3,,,False,,
+model only,5013,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5014,laugh,artefact,2.9,,,,,,False,False
+model only,5014,laugh,artefact,5.8,,,,,,False,False
+model only,5014,cough,artefact,3.8,,,,,,False,False
+model only,5014,bump,artefact,2.0,,,,,,False,False
+model only,5014,bump,artefact,2.0,,,,,,False,False
+model only,5014,belt_adjust,artefact,2.9,,,,,,False,False
+model only,5014,rough_road,artefact,13.6,,,,,,False,False
+model only,5014,stress,normal,46.8,,,,,,False,False
+model only,5014,seizure,seizure,55.9,True,2.1,True,False,,,
+model only,5014,pause,cardiac,14.1,True,2.77,False,False,,,
+model only,5014,vt,cardiac,29.4,True,2.0,False,False,,,
+model only,5014,vf,cardiac,22.7,True,2.7,False,False,,,
+model only,5014,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5014,flatline,fault,4.0,True,0.3,,,False,,
+model only,5014,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5014,saturation,fault,3.0,True,0.3,,,False,,
+model only,5014,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5015,laugh,artefact,2.6,,,,,,False,False
+model only,5015,laugh,artefact,4.5,,,,,,False,False
+model only,5015,cough,artefact,3.6,,,,,,False,False
+model only,5015,bump,artefact,2.0,,,,,,False,False
+model only,5015,bump,artefact,2.0,,,,,,False,False
+model only,5015,belt_adjust,artefact,3.9,,,,,,False,False
+model only,5015,rough_road,artefact,20.3,,,,,,False,False
+model only,5015,stress,normal,42.3,,,,,,False,False
+model only,5015,seizure,seizure,31.4,True,2.2,True,False,,,
+model only,5015,pause,cardiac,7.4,True,2.74,False,False,,,
+model only,5015,vt,cardiac,17.5,True,2.4,False,False,,,
+model only,5015,vf,cardiac,14.8,True,2.0,False,False,,,
+model only,5015,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5015,flatline,fault,4.0,True,0.9,,,False,,
+model only,5015,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5015,saturation,fault,3.0,True,0.3,,,False,,
+model only,5015,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5016,laugh,artefact,3.2,,,,,,False,False
+model only,5016,laugh,artefact,5.2,,,,,,False,False
+model only,5016,cough,artefact,3.7,,,,,,False,False
+model only,5016,bump,artefact,2.0,,,,,,False,False
+model only,5016,bump,artefact,2.0,,,,,,False,False
+model only,5016,belt_adjust,artefact,3.7,,,,,,False,False
+model only,5016,rough_road,artefact,19.9,,,,,,False,False
+model only,5016,stress,normal,34.2,,,,,,False,False
+model only,5016,seizure,seizure,53.8,True,2.0,True,False,,,
+model only,5016,pause,cardiac,13.3,True,2.73,False,False,,,
+model only,5016,vt,cardiac,15.6,True,2.2,False,False,,,
+model only,5016,vf,cardiac,19.2,True,2.7,False,False,,,
+model only,5016,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5016,flatline,fault,4.0,True,0.3,,,False,,
+model only,5016,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5016,saturation,fault,3.0,True,0.3,,,False,,
+model only,5016,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5017,laugh,artefact,3.1,,,,,,False,False
+model only,5017,laugh,artefact,5.1,,,,,,False,False
+model only,5017,cough,artefact,3.2,,,,,,False,False
+model only,5017,bump,artefact,2.0,,,,,,False,False
+model only,5017,bump,artefact,2.0,,,,,,False,False
+model only,5017,belt_adjust,artefact,2.8,,,,,,False,False
+model only,5017,rough_road,artefact,11.7,,,,,,False,False
+model only,5017,stress,normal,43.6,,,,,,False,False
+model only,5017,seizure,seizure,40.4,True,2.0,True,False,,,
+model only,5017,pause,cardiac,7.0,True,2.86,False,False,,,
+model only,5017,vt,cardiac,20.6,True,2.0,False,False,,,
+model only,5017,vf,cardiac,12.6,True,2.5,False,False,,,
+model only,5017,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5017,flatline,fault,4.0,True,0.9,,,False,,
+model only,5017,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5017,saturation,fault,3.0,True,0.3,,,False,,
+model only,5017,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5018,laugh,artefact,2.4,,,,,,False,False
+model only,5018,laugh,artefact,3.8,,,,,,False,False
+model only,5018,cough,artefact,2.4,,,,,,False,False
+model only,5018,bump,artefact,2.0,,,,,,False,False
+model only,5018,bump,artefact,2.0,,,,,,False,False
+model only,5018,belt_adjust,artefact,2.2,,,,,,False,False
+model only,5018,rough_road,artefact,29.6,,,,,,False,False
+model only,5018,stress,normal,32.2,,,,,,False,False
+model only,5018,seizure,seizure,57.3,True,2.0,True,False,,,
+model only,5018,pause,cardiac,7.5,True,2.76,False,False,,,
+model only,5018,vt,cardiac,13.6,True,2.1,False,False,,,
+model only,5018,vf,cardiac,16.7,True,2.4,False,False,,,
+model only,5018,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5018,flatline,fault,4.0,True,0.3,,,False,,
+model only,5018,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5018,saturation,fault,3.0,True,0.3,,,False,,
+model only,5018,imu_error,fault,4.0,True,0.1,,,False,,
+model only,5019,laugh,artefact,3.0,,,,,,False,False
+model only,5019,laugh,artefact,3.5,,,,,,False,False
+model only,5019,cough,artefact,2.9,,,,,,False,False
+model only,5019,bump,artefact,2.0,,,,,,False,False
+model only,5019,bump,artefact,2.0,,,,,,False,False
+model only,5019,belt_adjust,artefact,2.5,,,,,,False,False
+model only,5019,rough_road,artefact,28.0,,,,,,False,False
+model only,5019,stress,normal,45.0,,,,,,False,False
+model only,5019,seizure,seizure,45.8,True,2.0,True,False,,,
+model only,5019,pause,cardiac,8.3,True,2.75,False,False,,,
+model only,5019,vt,cardiac,26.9,True,2.1,False,False,,,
+model only,5019,vf,cardiac,18.9,True,2.4,False,False,,,
+model only,5019,leads_off,fault,5.0,True,0.3,,,False,,
+model only,5019,flatline,fault,4.0,True,0.3,,,False,,
+model only,5019,packet_loss,fault,1.5,True,0.6,,,False,,
+model only,5019,saturation,fault,3.0,True,0.3,,,False,,
+model only,5019,imu_error,fault,4.0,True,0.1,,,False,,
