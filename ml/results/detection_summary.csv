@@ -1,20 +1,20 @@
 mode,kind,n,sensitivity,median_s,p95_s,target_s,within_target,unresponsive,wrong_class_or_false_emergency,false_alarm_rate,checking_rate
-model+rules,seizure,20,1.0,2.1,3.31,3.0,0.9,1.0,0.0,,
-model+rules,pause,20,1.0,2.84,3.05,3.5,1.0,1.0,0.0,,
-model+rules,vt,20,1.0,2.2,2.91,5.0,1.0,0.75,0.0,,
+model+rules,seizure,20,1.0,3.1,4.32,3.0,0.3,1.0,0.0,,
+model+rules,pause,20,1.0,3.04,3.07,3.5,1.0,1.0,0.0,,
+model+rules,vt,20,1.0,2.2,3.56,5.0,0.95,0.7,0.0,,
 model+rules,vf,20,1.0,2.5,2.92,5.0,1.0,0.9,0.0,,
 model+rules,leads_off,20,1.0,0.3,0.3,1.0,1.0,,0.0,,
 model+rules,flatline,20,1.0,0.3,1.0,1.0,1.0,,0.0,,
 model+rules,packet_loss,20,1.0,0.6,0.6,1.0,1.0,,0.0,,
 model+rules,saturation,20,1.0,0.3,0.3,1.0,1.0,,0.0,,
 model+rules,imu_error,20,1.0,0.1,0.1,1.0,1.0,,0.0,,
-model+rules,laugh,40,,,,,,,,0.0,0.05
+model+rules,laugh,40,,,,,,,,0.025,0.125
 model+rules,cough,20,,,,,,,,0.0,0.05
 model+rules,bump,40,,,,,,,,0.0,0.0
 model+rules,belt_adjust,20,,,,,,,,0.0,0.0
 model+rules,rough_road,20,,,,,,,,0.0,0.0
 model+rules,stress,20,,,,,,,,0.0,0.0
-rules only,seizure,20,1.0,3.45,6.83,3.0,0.35,0.9,0.0,,
+rules only,seizure,20,0.95,4.6,9.05,3.0,0.0,0.9,0.0,,
 rules only,pause,20,1.0,3.04,3.12,3.5,1.0,1.0,0.0,,
 rules only,vt,20,1.0,4.85,6.03,5.0,0.7,0.5,0.0,,
 rules only,vf,20,0.75,10.7,18.96,5.0,0.1,0.1,0.0,,
@@ -23,24 +23,9 @@ rules only,flatline,20,1.0,0.3,1.0,1.0,1.0,,0.0,,
 rules only,packet_loss,20,1.0,0.6,0.6,1.0,1.0,,0.0,,
 rules only,saturation,20,1.0,0.3,0.3,1.0,1.0,,0.0,,
 rules only,imu_error,20,1.0,0.1,0.1,1.0,1.0,,0.0,,
-rules only,laugh,40,,,,,,,,0.2,0.3
-rules only,cough,20,,,,,,,,0.85,0.9
-rules only,bump,40,,,,,,,,0.025,0.025
-rules only,belt_adjust,20,,,,,,,,0.0,0.05
+rules only,laugh,40,,,,,,,,0.05,0.3
+rules only,cough,20,,,,,,,,0.55,0.9
+rules only,bump,40,,,,,,,,0.0,0.0
+rules only,belt_adjust,20,,,,,,,,0.0,0.0
 rules only,rough_road,20,,,,,,,,0.0,0.0
 rules only,stress,20,,,,,,,,0.0,0.0
-model only,seizure,20,1.0,2.0,3.31,3.0,0.9,1.0,0.0,,
-model only,pause,20,1.0,2.74,2.87,3.5,1.0,0.0,0.0,,
-model only,vt,20,1.0,2.1,2.81,5.0,1.0,0.0,0.0,,
-model only,vf,20,1.0,2.4,2.81,5.0,1.0,0.0,0.0,,
-model only,leads_off,20,1.0,0.3,0.3,1.0,1.0,,0.1,,
-model only,flatline,20,1.0,0.3,1.0,1.0,1.0,,0.0,,
-model only,packet_loss,20,1.0,0.6,0.6,1.0,1.0,,0.0,,
-model only,saturation,20,1.0,0.3,0.3,1.0,1.0,,0.0,,
-model only,imu_error,20,1.0,0.1,0.1,1.0,1.0,,0.0,,
-model only,laugh,40,,,,,,,,0.0,0.1
-model only,cough,20,,,,,,,,0.0,0.05
-model only,bump,40,,,,,,,,0.0,0.0
-model only,belt_adjust,20,,,,,,,,0.0,0.0
-model only,rough_road,20,,,,,,,,0.0,0.0
-model only,stress,20,,,,,,,,0.0,0.0

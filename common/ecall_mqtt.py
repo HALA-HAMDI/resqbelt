@@ -46,7 +46,7 @@ class EcallClient:
         self.log(f"eCall: connected to {self.host}:{self.port} (TLS, client certificate)")
 
     def _on_disconnect(self, c, ud, flags, rc=None, props=None):
-        if self.connected: self.log("eCall: connection to the emergency centre lost, reconnecting")
+        if self.connected and not getattr(self, "_closing", False): self.log("eCall: connection to the emergency centre lost, reconnecting")
         self.connected = False
 
     def _on_message(self, c, ud, msg):
@@ -93,6 +93,7 @@ class EcallClient:
             self.tick(); time.sleep(0.05)
 
     def close(self):
+        self._closing = True
         self.running = False
         try:
             if self.client: self.client.loop_stop(); self.client.disconnect()
